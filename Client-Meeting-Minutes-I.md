@@ -1,10 +1,10 @@
-# Meeting Minutes – RehabEdge Project
-* Date: Wednesday, 09/03/2025,Time: 07:00 PM, Location: Zoom Meeting
+# Meeting Minutes – RehabEdge Project (Group 4)
+* Date: Wednesday, 09/03/2025,Time: 05:00 PM, Location: Zoom Meeting
 # Who Was Present
-* Jhansi Akshara Sanagala
-* Vaishnavi Sidduri
-* Praneetha Reddy Lakkam
-* Chaithanya Reddy Pailla
+* Jhansi Akshara Sanagala - Frontend Developer (responsible for building the mobile/web interface for patients).
+* Vaishnavi Sidduri -Project Manager & Backend Developer (responsible for managing tasks, client communication, and backend API development).
+* Praneetha Reddy Lakkam - Tester & Documentation Lead (responsible for quality testing of the application and preparing project documentation).
+* Chaithanya Reddy Pailla - Database Administrator (responsible for designing and maintaining the database for problem detection logs and patient records).
 # Meeting Agenda
 * Review MVP Scope – Confirm decision to start with hand-related problems only, since full-body detection requires a large dataset and more time.
 * Demonstrate AI Prototype – Present the initial AI module detecting simple hand issues such as restricted movement, improper angle, or abnormal tremors.
