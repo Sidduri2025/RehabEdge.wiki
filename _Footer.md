@@ -1,0 +1,1 @@
+- [ Project charter](https://github.com/Sidduri2025/RehabEdge/wiki/Project-Charter)
