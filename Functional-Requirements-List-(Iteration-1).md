@@ -16,4 +16,5 @@
 12.The system SHOULD generate visual progress reports for both patients and doctors.
 ## **Optional Requirements (System MAY)**
 13.The system MAY allow patients to schedule virtual appointments with doctors.
+
 14.The system MAY allow patients to share progress reports with caregivers or family members.
