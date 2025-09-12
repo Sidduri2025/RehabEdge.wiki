@@ -2,3 +2,4 @@
 - [ About the Developer](https://github.com/Sidduri2025/GDP-project--04/wiki/About-the-Developers)
 - [ client meeting 0](https://github.com/Sidduri2025/RehabEdge/wiki/Cilent-Meeting-0)
 - [ client Meeting 1](https://github.com/Sidduri2025/RehabEdge/wiki/Client-Meeting-Minutes-I)
+- [ Functional Requirements](https://github.com/Sidduri2025/RehabEdge/wiki/Functional-Requirements-List-(Iteration-1))
