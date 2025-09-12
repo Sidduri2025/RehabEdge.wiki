@@ -9,8 +9,10 @@
 8.	The system SHALL notify doctors when a patient misses multiple therapy sessions.
 9.	The system SHALL NOT store passwords in plain text.
 ## **Recommended Requirements (System SHOULD)**
-10.The system SHOULD allow patients to receive corrective feedback in real-time during exercises.
+10.The system SHOULD allow patients to receive corrective feedback in real-time during exercises.  
+
 11.The system SHOULD allow Doctors to set personalized exercise plans per patient.
+
 12.The system SHOULD generate visual progress reports for both patients and doctors.
 ## **Optional Requirements (System MAY)**
 13.The system MAY allow patients to schedule virtual appointments with doctors.
