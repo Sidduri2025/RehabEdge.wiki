@@ -1,4 +1,4 @@
-**# Proposed Prototypes—RehabEdge**
+# **Proposed Prototypes—RehabEdge**
 
 **## Goals and Desires**
 
