@@ -1,5 +1,3 @@
-# **Proposed Prototypes—RehabEdge**
-
 ## **Goals and Desires**
 
 We want to make a mobile and web-based program that will let patients practice their physical therapy exercises at home and give doctors tools to keep an eye on their rehabilitation.
