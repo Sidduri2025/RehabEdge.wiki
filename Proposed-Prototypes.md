@@ -1,6 +1,6 @@
 # **Proposed Prototypes—RehabEdge**
 
-**## Goals and Desires**
+## **Goals and Desires**
 
 We want to make a mobile and web-based program that will let patients practice their physical therapy exercises at home and give doctors tools to keep an eye on their rehabilitation.
 
@@ -12,13 +12,13 @@ Our app will send patients regular reminders to do their therapy to make sure th
 
 It will also have a doctor's dashboard where doctors can look at a patient's history, see weekly progress reports, and change therapy plans as needed.
 
-**## Prototype**
+## **Prototype**
 
 A simple app that lets a patient check in, get daily reminders, and keep track of therapy sessions.
 
 There will be a tool that uses a camera to fix your posture by analyzing your exercises in real time and giving you feedback right away.
 
-**### The patient side will let you:**
+### **The patient side will let you:**
 
 * Looking at charts that show improvement every day or week
 
@@ -26,7 +26,7 @@ There will be a tool that uses a camera to fix your posture by analyzing your ex
 
 * Checking input on your posture while you work out
 
-**### The doctor's side will let:**
+### **The doctor's side will let:**
 
 * Seeing the patient's activity history and accuracy scores
 
