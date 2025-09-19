@@ -1,36 +1,11 @@
-## **Goals and Desires**
+## **Project Description:**
 
-We want to make a mobile and web-based program that will let patients practice their physical therapy exercises at home and give doctors tools to keep an eye on their rehabilitation.
+RehabEdge is a mobile and web app that helps patients do their home therapy exercises by using AI to watch their posture through a camera. The app's goal is to help patients stick to their therapy schedules and give doctors useful information about how their patients are getting better.
 
-This app will employ Edge AI based on cameras to check the posture of patients in real time and provide them suggestions on how to fix it.
+## **Patient Reminder System**
+A way to remind patients The main purpose of this prototype is to help patients stay with their treatment. The mobile app will send daily reminders for exercises, which can be changed to fit the patient's schedule. The goal is to make sure that patients don't miss sessions and can keep to a regular schedule.
 
-We want to make the app easy to use and accessible so that patients will stick with it and doctors will be able to readily see how their patients are doing.
+A dashboard on the web that shows doctors how their patients are doing over time. Doctors will be able to see weekly exercise scores, check to see if each exercise was done, and look at trends to help them make smart choices about how to help patients recover.
 
-Our app will send patients regular reminders to do their therapy to make sure they stick to their routines.
-
-It will also have a doctor's dashboard where doctors can look at a patient's history, see weekly progress reports, and change therapy plans as needed.
-
-## **Prototype**
-
-A simple app that lets a patient check in, get daily reminders, and keep track of therapy sessions.
-
-There will be a tool that uses a camera to fix your posture by analyzing your exercises in real time and giving you feedback right away.
-
-### **The patient side will let you:**
-
-* Looking at charts that show improvement every day or week
-
-* Getting reminders and notifications
-
-* Checking input on your posture while you work out
-
-### **The doctor's side will let:**
-
-* Seeing the patient's activity history and accuracy scores
-
-* Keeping track of weekly progress and missing sessions
-
-* Sending patients words of support or feedback
-
-Before they can use their interfaces, both doctors and patients will have to check in through a basic mechanism.
-
+### **Doctor Login and Patient Management**
+Logging in as a doctor and taking care of patientsA secure way for doctors to log in and keep track of more than one patient at a time. Doctors can give personalized advice by looking at patient profiles, their exercise history, and patterns in how they do things.
