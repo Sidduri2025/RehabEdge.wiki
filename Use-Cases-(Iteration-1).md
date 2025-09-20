@@ -98,40 +98,5 @@ System saves plan and notifies patient.
 
 •  **Schedule Conflict** → If the system detects overlapping exercise times (e.g., patient already has another session), it extends the flow by suggesting an alternative schedule.
 
-**Use Case 3:** View Progress and Reports
 
-**Use Case Diagram**: 
-
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/0dafc21e-9a38-4129-9b46-c685d9b6e221" />
-
-
-
-
-**Actor**: Patient / Doctor
-
-**Scope**: RehabEdge – Remote Physical Therapy
-
-**Brief**: The system generates progress reports based on exercise sessions and displays them for patients and doctor.
-
-**Stakeholders**: Patient, Doctor
-
-**Preconditions**: At least one exercise session has been completed. User is logged in.
-
-**Postconditions**: Progress report generated. Recommendations or alerts sent if necessary.
-
-**Triggers**: User selects “View Progress” or requests report.
-
-**Basic Flow**: User logs in. 
-
-User selects “View Progress” option. 
-
-System retrieves and displays exercise data.
- 
-System highlights milestones, improvements, and alerts.
-
-**Extensions**:
-
-3a. **Data unavailable** → system displays “No data available” message.
-
-3b. **System detects unusual progress** → generates alert for therapist.
  
