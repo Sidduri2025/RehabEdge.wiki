@@ -1,6 +1,6 @@
 # Use Cases for Physical Therapy
-## Use Case 1 : Patient
-Use Case Diagram:
+## Use Case 1 : Perform Remote Exercise Session
+**Use Case Diagram**:
 
 
 
@@ -38,6 +38,8 @@ Session ends, data is saved, and progress report is updated.
 
 
 ## Use Case 2: Assign Exercise Plan
+<img width="1286" height="846" alt="image" src="https://github.com/user-attachments/assets/25ec528b-c1b5-436f-8919-56bda1b56100" />
+
 
 **Actor**: Doctors
 **Scope**: RehabEdge – Remote Physical Therapy
