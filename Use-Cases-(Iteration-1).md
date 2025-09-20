@@ -1,8 +1,9 @@
 # Use Cases for Physical Therapy
 ## Use Case 1 : Perform Remote Exercise Session
 **Use Case Diagram**:
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/1b05d578-4341-4cd2-b7be-07fffb0d3883" />
 
+
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/1b05d578-4341-4cd2-b7be-07fffb0d3883" />
 
 
 **Actor**: Patient
@@ -40,6 +41,8 @@ Session ends, data is saved, and progress report is updated.
 
 ## Use Case 2: Assign Exercise Plan
 **Use Case Diagram**: 
+
+
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/25ec528b-c1b5-436f-8919-56bda1b56100" />
 
 
@@ -49,30 +52,16 @@ Session ends, data is saved, and progress report is updated.
 **Stakeholders**: Doctors, Patient, System Administrator
 
 **Preconditions**:
-
-Doctors is logged into the system.
-
-Patient profile exists.
+Doctors is logged into the system. Patient profile exists.
 
 **Postconditions**:
-
-Exercise plan is available to the patient.
-
-Notifications sent to patient.
+Exercise plan is available to the patient. Notifications sent to patient.
 
 **Triggers**:
-
 Doctors wants to update or assign exercises.
 
 **Basic Flow**:
-
-Doctors logs into RehabEdge.
-
-Doctors selects a patient.
-
-Doctors creates/updates exercise plan.
-
-System saves plan and notifies patient.
+Doctors logs into RehabEdge. Doctors selects a patient. Doctors creates/updates exercise plan. System saves plan and notifies patient.
 
 **Extensions**:
 
@@ -81,39 +70,15 @@ System saves plan and notifies patient.
 
 Use Case 3: View Progress and Reports
 
-Actor: Patient / Doctor
-Scope: RehabEdge – Remote Physical Therapy
-Brief: The system generates progress reports based on exercise sessions and displays them for patients and therapists.
-Stakeholders: Patient, Doctor
-
-Preconditions:
-
-At least one exercise session has been completed.
-
-User is logged in.
-
-Postconditions:
-
-Progress report generated.
-
-Recommendations or alerts sent if necessary.
-
-Triggers:
-
-User selects “View Progress” or requests report.
-
-Basic Flow:
-
-User logs in.
-
-User selects “View Progress” option.
-
-System retrieves and displays exercise data.
-
-System highlights milestones, improvements, and alerts.
-
-Extensions:
-
+**Actor**: Patient / Doctor
+**Scope**: RehabEdge – Remote Physical Therapy
+**Brief**: The system generates progress reports based on exercise sessions and displays them for patients and therapists.
+**Stakeholders**: Patient, Doctor
+**Preconditions**: At least one exercise session has been completed. User is logged in.
+**Postconditions**: Progress report generated. Recommendations or alerts sent if necessary.
+**Triggers**: User selects “View Progress” or requests report.
+**Basic Flow**: User logs in. User selects “View Progress” option. System retrieves and displays exercise data. System highlights milestones, improvements, and alerts.
+**Extensions**:
 3a. Data unavailable → system displays “No data available” message.
 
 3b. System detects unusual progress → generates alert for therapist.
