@@ -38,7 +38,7 @@ Session ends, data is saved, and progress report is updated.
 
 
 ## Use Case 2: Assign Exercise Plan
-<img width="1286" height="846" alt="image" src="https://github.com/user-attachments/assets/25ec528b-c1b5-436f-8919-56bda1b56100" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/25ec528b-c1b5-436f-8919-56bda1b56100" />
 
 
 **Actor**: Doctors
