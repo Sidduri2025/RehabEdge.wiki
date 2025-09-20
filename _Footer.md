@@ -6,4 +6,4 @@
 - [ Functional Requirements list(iteration1)](https://github.com/Sidduri2025/RehabEdge/wiki/Functional-Requirements-List-(Iteration-1))
 - [ Problem statement 1](https://github.com/Sidduri2025/RehabEdge/wiki/Problem-statement-(Draft1))
 - [Proposed Prototypes](https://github.com/Sidduri2025/RehabEdge/wiki/Proposed-Prototypes)
-- [ Use case (iteration-1) (https://github.com/Sidduri2025/RehabEdge/wiki/Use-Cases-(Iteration-1))
+- [ Use case (iteration-1) ](https://github.com/Sidduri2025/RehabEdge/wiki/Use-Cases-(Iteration-1))
