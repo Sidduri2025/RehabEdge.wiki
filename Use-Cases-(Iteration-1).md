@@ -78,9 +78,11 @@ Exercise plan is available to the patient.
 Notifications sent to patient.
 
 **Triggers**:
+
 Doctors wants to update or assign exercises.
 
 **Basic Flow**:
+
 Doctors logs into RehabEdge. 
 
 Doctors selects a patient. 
@@ -93,9 +95,17 @@ System saves plan and notifies patient.
 
 4a 
 •  **Patient Profile Incomplete** → If the patient’s details are missing, the system will extend the main use case by asking the doctor to update the profile.
+
 •  **Schedule Conflict** → If the system detects overlapping exercise times (e.g., patient already has another session), it extends the flow by suggesting an alternative schedule.
 
 **Use Case 3:** View Progress and Reports
+
+**Use Case Diagram**: 
+
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/0dafc21e-9a38-4129-9b46-c685d9b6e221" />
+
+
+
 
 **Actor**: Patient / Doctor
 
@@ -112,11 +122,15 @@ System saves plan and notifies patient.
 **Triggers**: User selects “View Progress” or requests report.
 
 **Basic Flow**: User logs in. 
+
 User selects “View Progress” option. 
-System retrieves and displays exercise data. 
+
+System retrieves and displays exercise data.
+ 
 System highlights milestones, improvements, and alerts.
 
 **Extensions**:
+
 3a. **Data unavailable** → system displays “No data available” message.
 
 3b. **System detects unusual progress** → generates alert for therapist.
