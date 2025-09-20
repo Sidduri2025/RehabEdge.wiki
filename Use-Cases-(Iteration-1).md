@@ -46,6 +46,7 @@ Session ends, data is saved, and progress report is updated.
 
 3a. 
 •  **Device Fails to Track** → If the AI camera can’t detect movement, the system alerts patient & doctor.
+
 •  **Incorrect Exercise Correction** → If patient does an exercise wrong, the system extends the session by suggesting corrections.
 
 
