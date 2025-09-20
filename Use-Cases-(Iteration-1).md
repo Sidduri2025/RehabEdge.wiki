@@ -1,6 +1,7 @@
 # Use Cases for Physical Therapy
 ## Use Case 1 : Perform Remote Exercise Session
 **Use Case Diagram**:
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/1b05d578-4341-4cd2-b7be-07fffb0d3883" />
 
 
 
@@ -38,6 +39,7 @@ Session ends, data is saved, and progress report is updated.
 
 
 ## Use Case 2: Assign Exercise Plan
+**Use Case Diagram**: 
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/25ec528b-c1b5-436f-8919-56bda1b56100" />
 
 
