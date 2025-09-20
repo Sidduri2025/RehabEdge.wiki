@@ -43,8 +43,9 @@ System provides real-time feedback.
 Session ends, data is saved, and progress report is updated.
 
 **Extensions (Alternate Flows)(<<extend>>)**:
+
 3a. 
-•  **Device Fails to Track** → If the AI camera can’t detect movement, the system alerts patient & therapist.
+•  **Device Fails to Track** → If the AI camera can’t detect movement, the system alerts patient & doctor.
 •  **Incorrect Exercise Correction** → If patient does an exercise wrong, the system extends the session by suggesting corrections.
 
 
@@ -90,7 +91,7 @@ System saves plan and notifies patient.
 **Extensions**:
 
 4a 
-•  **Patient Profile Incomplete** → If the patient’s details are missing, the system will extend the main use case by asking the therapist to update the profile.
+•  **Patient Profile Incomplete** → If the patient’s details are missing, the system will extend the main use case by asking the doctor to update the profile.
 •  **Schedule Conflict** → If the system detects overlapping exercise times (e.g., patient already has another session), it extends the flow by suggesting an alternative schedule.
 
 **Use Case 3:** View Progress and Reports
@@ -99,7 +100,7 @@ System saves plan and notifies patient.
 
 **Scope**: RehabEdge – Remote Physical Therapy
 
-**Brief**: The system generates progress reports based on exercise sessions and displays them for patients and therapists.
+**Brief**: The system generates progress reports based on exercise sessions and displays them for patients and doctor.
 
 **Stakeholders**: Patient, Doctor
 
