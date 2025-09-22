@@ -1,4 +1,4 @@
-# Project Charter – *EhabEdge: Remote Physical Therapy with Edge AI*
+# Project Charter – *RehabEdge: Remote Physical Therapy with Edge AI*
 
 ## Summary of the Problem  
 When patients do physical therapy at home, it’s easy to miss sessions or do exercises with the wrong posture since no one is watching.  
