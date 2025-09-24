@@ -27,17 +27,17 @@
 13.The system **SHALL** generate visual progress reports for both patients and doctors.
 
 ## Recommended Requirements (System SHOULD)
-14.The system **SHOULD ** generate a weekly summary of patient progress.
+14.The system **SHOULD** generate a weekly summary of patient progress.
 
-15.The system **SHOULD ** allow doctors to view historical exercise data for a patient.
+15.The system **SHOULD** allow doctors to view historical exercise data for a patient.
 
-16.The system **SHOULD ** allow Doctors to set personalized exercise plans per patient.
+16.The system **SHOULD** allow Doctors to set personalized exercise plans per patient.
 
-17.The system **SHOULD **  notify patients about upcoming virtual appointments.
+17.The system **SHOULD**  notify patients about upcoming virtual appointments.
 
 ## Optional Requirements (System MAY)
-18.The system **MAY ** allow patients to schedule virtual appointments with doctors.
+18.The system **MAY** allow patients to schedule virtual appointments with doctors.
 
-19.The system **MAY ** allow patients to manually log completed exercises.
+19.The system **MAY** allow patients to manually log completed exercises.
 
-20.The system **MAY ** allow patients to share progress reports with caregivers or family members.
+20.The system **MAY** allow patients to share progress reports with caregivers or family members.
