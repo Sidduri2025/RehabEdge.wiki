@@ -1,3 +1,7 @@
+Functional Requirements Iteration-2:Vaishnavi Sidduri, Praneetha Reddy Lakkam, Chaithanya Reddy Pailla, Jhansi Akshara Sanagala.
+
+RehabEdge - A mobile and web app that guides patients through home therapy exercises using camera-based AI to check posture
+
 ## Mandatory Requirements (System SHALL)
 1.The system **SHALL** allow patients to create 
 
