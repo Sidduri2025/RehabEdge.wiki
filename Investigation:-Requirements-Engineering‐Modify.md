@@ -1,6 +1,7 @@
 **Rehab Edge: Remote Physical Therapy with Edge AI**
 **(GROUP – 04)**
 **1. What is requirements engineering?**
+
 Requirements engineering is the method of defining what a software system is supposed to do and making sure those requirements are well documented,
 
  agreed to, and communicated. Requirements engineering makes certain that the final product is what users and stakeholders require. (Sommerville, 2016)
@@ -8,7 +9,6 @@ Requirements engineering is the method of defining what a software system is sup
 **2. In an agile/iterative software development setting, will you undergo this process once or multiple times?**
 
 In an agile system, requirements engineering is not done once. It is instead done continuously throughout the project. New or changed requirements can 
-
 emerge in every sprint or iteration as client and user input is gathered. (Wiegers & Beatty, 2013)
 
 **3. What are the different requirements engineering activities? Who takes part in those activities**
