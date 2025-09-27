@@ -43,7 +43,6 @@ End Users (Doctors and Patients – Functional Stakeholders): Doctors monitor pa
 outcomes.
 
 **5. For each of the roles in the above two questions, identify who fills those roles For each of the roles in the above two questions, identify who 
-
 fills those roles (for example, your team is the developer(s), etc).  Remember that one person/group can play multiple roles!**
 
 Frontend Developer – Jhansi Akshara Sanagala
