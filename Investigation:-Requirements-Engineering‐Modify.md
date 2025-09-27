@@ -14,11 +14,9 @@ emerge in every sprint or iteration as client and user input is gathered. (Wiege
 **3. What are the different requirements engineering activities? Who takes part in those activities**
 
 Requirements Elicitation: Frontend Developer works with doctors and patients to gather interface needs, Project Manager leads discussions, and Professors
-
- provide academic guidance.
+provide academic guidance.
 
 Requirements Analysis: Project Manager and Backend Developer resolve conflicts and set priorities, while Database Administrator analyzes storage and 
-
 query requirements.
 
 Requirements Specification: Tester & Documentation Lead record the requirements clearly, and Professors review them for correctness.
