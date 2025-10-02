@@ -111,9 +111,8 @@ Extensions:
 
 7.	Confirmation displayed.
 
-**      Extensions:**
-
-	4a. Old password incorrect → system rejects request.
+    ** Extensions**:
+        4a. Old password incorrect → system rejects request.
 
 	5a. New password weak → system requests stronger password.
 
@@ -149,9 +148,10 @@ Extensions:
 
 6.	Confirmation shown and session ends.
 
-      Extensions:
+      **Extensions**:
 
 	3a. Patient cancels → deletion aborted.
+
         4a. System error → account not deleted, error shown.
 
 # Use Case 5: The system SHALL allow doctors to create accounts.
