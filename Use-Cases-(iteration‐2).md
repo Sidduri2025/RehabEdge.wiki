@@ -111,7 +111,7 @@ Extensions:
 
 7.	Confirmation displayed.
 
-** Extensions**:
+**Extensions**:
 * 4a. Old password incorrect → system rejects request.
 
 * 5a. New password weak → system requests stronger password.
