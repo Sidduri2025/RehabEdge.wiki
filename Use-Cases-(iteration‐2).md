@@ -58,15 +58,22 @@
 
 **Basic Flow:**
 	* Patient logs in.
+
  	* Patient selects "Update Account."
+
         * System displays current details.
+
         * Patient edits details.
+
         * System validates input.
+
         * System saves updated details.
+
         * Confirmation is shown.
 
 Extensions:
 •	5a. Invalid details entered → system prompts correction.
+
 •	6a. System error → update not saved, error shown.
 
 # Use Case 3: The system SHALL allow patients to change their account password.
@@ -89,11 +96,17 @@ Extensions:
 
 **Basic Flow:**
 1.	Patient logs in.
+
 2.	Patient selects "Change Password."
+
 3.	System prompts for old and new password.
+
 4.	Patient enters required details.
+
 5.	System validates old password and new password rules.
+
 6.	System updates password.
+
 7.	Confirmation displayed.
 
       Extensions:
@@ -123,10 +136,15 @@ Extensions:
 **Basic Flow:**
 
 1.	Patient logs in.
+
 2.	Patient selects "Delete Account."
+
 3.	System asks for confirmation.
+
 4.	Patient confirms.
+
 5.	System deletes account data.
+
 6.	Confirmation shown and session ends.
 
       Extensions:
@@ -139,144 +157,247 @@ Extensions:
 <img width="837" height="504" alt="image" src="https://github.com/user-attachments/assets/cfa7c7f3-05ec-4d10-a324-6850594e509f" />
 
 **Actors**: Doctor
+
 **Scope**: Account Management System
+
 **Brief**: Doctor registers a new account by providing required details.
+
 **Stakeholders**: Doctor, System Administrator.
+
 **Preconditions**: Doctor does not already have an existing account.
+
 **Postconditions**: A new doctor account is successfully created.
+
 **Trigger**: Doctor selects "Create Account."
-Basic Flow:
+
+**Basic Flow**:
+
 1.	Doctor selects "Create Account."
+
 2.	System prompts for professional and personal details.
+
 3.	Doctor enters details and submits.
+
 4.	System validates input and verifies doctor credentials (if required).
+
 5.	System creates doctor account.
+
 6.	Confirmation displayed.
+
       Extensions:
+
 o	3a. Invalid or missing details → system shows error.
+
 o	4a. Verification fails → account not created.
 
 # Use Case 6: The system SHALL authenticate user credentials using encryption
 ## Use Case 6: Authenticate User Credentials
 <img width="855" height="513" alt="image" src="https://github.com/user-attachments/assets/2987ee70-8e47-4909-8dfe-156e868f5e00" />
 
-Actors: Patient, Doctor, Admin
-Scope: Healthcare Management System
-Brief: Validates user login using encrypted credentials.
-Stakeholders: All users, Security Admin
-Preconditions: User has an account.
-Postconditions: User logged in or rejected.
-Trigger: User enters login credentials.
-Basic Flow:
+**Actors**: Patient, Doctor, Admin
+
+**Scope**: Healthcare Management System
+
+**Brief**: Validates user login using encrypted credentials.
+
+**Stakeholders**: All users, Security Admin
+
+**Preconditions**: User has an account.
+
+**Postconditions**: User logged in or rejected.
+
+**Trigger**: User enters login credentials.
+
+**Basic Flow:**
+
 1.	User enters username and password.
+
 2.	System encrypts password and compares with stored hash.
+
 3.	If matched → access granted.
-Extensions:
+
+**Extensions:**
+
 o	3a. Invalid login → error message shown.
+
 o	3b. Multiple failed attempts → account locked.
 
 # Use Case 7: The system SHALL send daily reminders to patients for scheduled therapy exercises.
 ## Use Case 7: Send Daily Reminders
 <img width="847" height="508" alt="image" src="https://github.com/user-attachments/assets/410a9e92-067d-453f-8bfb-205e27242bf5" />
 
-Actors: Patient
-Scope: Healthcare Management System
-Brief: System sends daily exercise reminders to patients.
-Stakeholders: Patients, Doctors
-Preconditions: Patient has active therapy schedule.
-Postconditions: Patient receives reminder notification.
-Trigger: Daily scheduler triggers reminder.
-Basic Flow:
+**Actors:** Patient
+
+**Scope**: Healthcare Management System
+
+**Brief**: System sends daily exercise reminders to patients.
+
+**Stakeholders**: Patients, Doctors
+
+**Preconditions**: Patient has active therapy schedule.
+
+**Postconditions**: Patient receives reminder notification.
+
+**Trigger:** Daily scheduler triggers reminder.
+
+**Basic Flow:**
+
 1.	Scheduler checks patient’s therapy plan.
+
 2.	System prepares reminder message.
+
 3.	System sends via email/SMS/app notification.
-Extensions:
+
+**Extensions:**
+
 o	3a. Network issue → reminder queued for retry.
 
 # Use Case 8: The system SHALL use the device camera to capture patient exercise sessions.
 ## Use Case 8: Capture Exercise Session
 <img width="813" height="488" alt="image" src="https://github.com/user-attachments/assets/97b07c78-3b70-4ee9-b346-d774657e4e87" />
 
-Actors: Patient
-Scope: Healthcare Management System
-Brief: System uses device camera to capture exercise sessions.
-Stakeholders: Patients, Doctors, Therapists
-Preconditions: Patient has camera-enabled device.
-Postconditions: Session video stored securely.
-Trigger: Patient starts exercise session.
-Basic Flow:
+**Actors:** Patient
+
+**Scope**: Healthcare Management System
+
+**Brief:** System uses device camera to capture exercise sessions.
+
+**Stakeholders**: Patients, Doctors, Therapists
+
+**Preconditions:** Patient has camera-enabled device.
+
+**Postconditions: **Session video stored securely.
+
+**Trigger:** Patient starts exercise session.
+
+**Basic Flow:**
+
 1.	Patient launches exercise capture.
+
 2.	System requests camera access.
+
 3.	Patient performs exercises.
+
 4.	Session recorded and stored.
-Extensions:
+
+**Extensions:**
+
 o	2a. Camera not available → error displayed.
+
 o	4a. Storage full → recording stopped with warning.
 
 # Use Case 9: The system SHALL store exercise history for each patient.
 ## Use Case 9: Store Exercise History
 <img width="752" height="451" alt="image" src="https://github.com/user-attachments/assets/17000c1b-4102-4f0d-89d5-2bfe999cf743" />
 
-Actors: Patient, Doctor
-Scope: Healthcare Management System
-Brief: Saves patients’ exercise activity history.
-Stakeholders: Patients, Doctors
-Preconditions: Patient performed exercises.
-Postconditions: Exercise history stored in database.
-Trigger: End of exercise session.
-Basic Flow:
+**Actors**: Patient, Doctor
+
+**Scope**: Healthcare Management System
+
+**Brief**: Saves patients’ exercise activity history.
+
+**Stakeholders**: Patients, Doctors
+
+**Preconditions**: Patient performed exercises.
+
+**Postconditions**: Exercise history stored in database.
+
+**Trigger**: End of exercise session.
+
+**Basic Flow:**
+
 1.	System collects exercise data.
+
 2.	Validates data.
+
 3.	Stores into patient’s history log.
+
 4.	Confirms storage success.
-Extensions:
+
+**Extensions:**
+
 o	2a. Data invalid → system discards.
+
 o	3a. Database unavailable → retry queued.
 
 # Use Case 10: The system SHALL provide doctors with a dashboard to view weekly progress and adherence.
 ## Use Case 10: Doctor Views Dashboard
 <img width="724" height="434" alt="image" src="https://github.com/user-attachments/assets/94bf4f20-7190-48f2-9fd6-ef3c854cab4e" />
 
-Actors: Doctor
-Scope: Healthcare Management System
-Brief: Doctor reviews patient progress via dashboard.
-Stakeholders: Doctors, Patients
-Preconditions: Patients have recorded exercise history.
-Postconditions: Weekly progress charts displayed.
-Trigger: Doctor selects “Dashboard”.
-Basic Flow:
+**Actors**: Doctor
+
+**Scope**: Healthcare Management System
+
+**Brief**: Doctor reviews patient progress via dashboard.
+
+**Stakeholders**: Doctors, Patients
+
+**Preconditions**: Patients have recorded exercise history.
+
+**Postconditions**: Weekly progress charts displayed.
+
+**Trigger**: Doctor selects “Dashboard”.
+
+**Basic Flow:**
+
 1.	Doctor opens dashboard.
+
 2.	System retrieves weekly exercise data.
+
 3.	System generates charts/tables.
+
 4.	Doctor reviews adherence and progress.
-Extensions:
+
+**Extensions**:
+
 o	2a. Data retrieval error → error shown.
+
 o	3a. No patient history → message displayed.
 
 # Use Case 11: The system SHALL notify doctors when a patient misses multiple therapy sessions.
 ## Use Case: Notify Doctor of Missed Sessions
 <img width="534" height="403" alt="image" src="https://github.com/user-attachments/assets/60948b04-ff4c-4c0e-a4a4-b96d4026a445" />
 
-Actor: System (primary), Doctor (secondary)
-Scope: RehabEdge – Remote Physical Therapy
-Brief: The system automatically tracks patient exercise sessions. If a patient misses multiple therapy sessions, the system notifies the doctor so appropriate action can be taken.
-Stakeholders: Patient, Doctor, System Administrator
-Preconditions:
+**Actor**: System (primary), Doctor (secondary)
+
+**Scope**: RehabEdge – Remote Physical Therapy
+
+**Brief**: The system automatically tracks patient exercise sessions. If a patient misses multiple therapy sessions, the system notifies the doctor so appropriate action can be taken.
+
+**Stakeholders**: Patient, Doctor, System Administrator
+
+**Preconditions**:
+
 •	Patient is registered and has assigned sessions.
+
 •	System is actively tracking attendance.
-Postconditions:
+
+**Postconditions**:
+
 •	Notification sent to Doctor.
+
 •	Patient record updated with missed session details.
-Triggers:
+
+**Triggers**:
+
 •	Patient misses multiple scheduled therapy sessions.
-Basic Flow:
+
+**Basic Flow:**
+
 1.	System monitors patient session attendance.
+
 2.	Patient misses more than the allowed number of sessions.
+
 3.	System automatically generates a notification.
+
 4.	Notification is sent to the Doctor.
+
 5.	Doctor reviews patient status and may take necessary action.
-Extensions (Alternate Flows):
+
+**Extensions (Alternate Flows):**
+
 •	2a. Grace Period: If the patient has a valid excuse (pre-approved leave), the system does not notify the doctor.
+
 •	2b. System Error: If tracking fails due to technical error, the system alerts the administrator instead of the doctor.
 
 # Use Case 12: The system SHALL NOT store passwords in plain text.
