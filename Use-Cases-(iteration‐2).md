@@ -217,10 +217,9 @@ Extensions:
 3.	If matched → access granted.
 
 **Extensions:**
+* 3a. Invalid login → error message shown.
 
-o	3a. Invalid login → error message shown.
-
-o	3b. Multiple failed attempts → account locked.
+* 3b. Multiple failed attempts → account locked.
 
 # Use Case 7: The system SHALL send daily reminders to patients for scheduled therapy exercises.
 ## Use Case 7: Send Daily Reminders
@@ -250,7 +249,7 @@ o	3b. Multiple failed attempts → account locked.
 
 **Extensions:**
 
-o	3a. Network issue → reminder queued for retry.
+* 3a. Network issue → reminder queued for retry.
 
 # Use Case 8: The system SHALL use the device camera to capture patient exercise sessions.
 ## Use Case 8: Capture Exercise Session
@@ -281,10 +280,9 @@ o	3a. Network issue → reminder queued for retry.
 4.	Session recorded and stored.
 
 **Extensions:**
+* 2a. Camera not available → error displayed.
 
-o	2a. Camera not available → error displayed.
-
-o	4a. Storage full → recording stopped with warning.
+* 4a. Storage full → recording stopped with warning.
 
 # Use Case 9: The system SHALL store exercise history for each patient.
 ## Use Case 9: Store Exercise History
@@ -315,10 +313,9 @@ o	4a. Storage full → recording stopped with warning.
 4.	Confirms storage success.
 
 **Extensions:**
+* 2a. Data invalid → system discards.
 
-o	2a. Data invalid → system discards.
-
-o	3a. Database unavailable → retry queued.
+* 3a. Database unavailable → retry queued.
 
 # Use Case 10: The system SHALL provide doctors with a dashboard to view weekly progress and adherence.
 ## Use Case 10: Doctor Views Dashboard
@@ -349,10 +346,9 @@ o	3a. Database unavailable → retry queued.
 4.	Doctor reviews adherence and progress.
 
 **Extensions**:
+* 2a. Data retrieval error → error shown.
 
-o	2a. Data retrieval error → error shown.
-
-o	3a. No patient history → message displayed.
+* 3a. No patient history → message displayed.
 
 # Use Case 11: The system SHALL notify doctors when a patient misses multiple therapy sessions.
 ## Use Case: Notify Doctor of Missed Sessions
