@@ -462,6 +462,14 @@ The system automatically generates visual progress reports (charts, graphs, summ
 4.	System displays report to the actor.
 5.	Actor may download or print the report.
 
+Alternative / Extension Flows
+
+3a. Missing Data
+
+If session data is incomplete or missing, the system generates a partial report.
+
+The report includes a warning that some sessions are unavailable.
+
 # Use Case 14: The system SHOULD generate a weekly summary of patient progress
 ## Use Case Name: Generate Weekly Patient Progress Summary
 <img width="521" height="335" alt="image" src="https://github.com/user-attachments/assets/bc16fc92-b183-4c09-9a1f-ba7d107b0086" />
