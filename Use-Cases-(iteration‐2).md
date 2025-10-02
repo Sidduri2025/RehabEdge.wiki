@@ -400,25 +400,33 @@ Extensions:
 <img width="340" height="396" alt="image" src="https://github.com/user-attachments/assets/76482bbb-e2c3-46a4-8b79-ef7d5cf55e15" />
 
 **Actors**: System, System Administrator
+
 **Scope**: Application Security
+
 **Brief**: The system must ensure that user passwords are stored securely using hashing and/or encryption, so that plain text passwords are never stored.
+
 **Stakeholders**:
 •	System Administrator: Ensures security compliance.
 •	Users: Their passwords are protected from unauthorized access.
+
 **Preconditions**:
 •	User account exists.
 •	Password is being created or updated.
+
 **Postconditions**:
 •	Password stored securely in hashed/encrypted form.
 •	Plain text password is never retrievable.
+
 **Triggers**:
 •	User creates a new account.
 •	User updates their password.
+
 **Basic Flow**:
 1.	User/System Administrator submits a new password.
 2.	System hashes/encrypts the password using secure algorithms (e.g., bcrypt, SHA-256 with salt).
 3.	System stores only the hashed/encrypted password in the database.
 4.	User can authenticate later using the stored hashed password.
+
 **Exceptions / Alternative Flows**:
 •	If hashing/encryption fails, an error is logged and the password is not stored.
 
@@ -428,19 +436,25 @@ Extensions:
 
 **Actors**:
 Patient, Doctor, System Administrator (optional, for managing/report access)
+
 **Scope**: RehabEdge – Remote Physical Therapy
+
 **Brief Description**:
 The system automatically generates visual progress reports (charts, graphs, summaries) to show a patient’s therapy performance over time. Both patients and doctors can view these reports to track improvement.
+
 **Preconditions**:
 •	Patient has an account and therapy sessions recorded.
 •	Doctor has access to assigned patients.
 •	System is operational and has stored session data.
+
 **Postconditions**:
 •	Visual report is generated and available for viewing.
 •	Reports may be downloadable or printable.
+
 **Triggers**:
 •	Patient or doctor requests a report.
 •	Scheduled automatic report generation (optional).
+
 **Basic Flow**:
 1.	Actor (Patient or Doctor) selects the “Generate Progress Report” option.
 2.	System retrieves relevant session and performance data.
@@ -453,30 +467,38 @@ The system automatically generates visual progress reports (charts, graphs, summ
 <img width="521" height="335" alt="image" src="https://github.com/user-attachments/assets/bc16fc92-b183-4c09-9a1f-ba7d107b0086" />
 
 **Actors**:
-•	Patient – Receives the summary (optional if summary is only for doctors)
-•	Doctor – Views the summary for monitoring patient progress
-•	System Administrator – Ensures system generates summaries correctly
+Patient – Receives the summary (optional if summary is only for doctors)
+Doctor – Views the summary for monitoring patient progress
+System Administrator – Ensures system generates summaries correctly
+
 **Scope**: RehabEdge – Remote Physical Therapy System
+
 **Brief Description**:
 The system automatically collects data from patients’ exercise sessions and generates a summary report at the end of each week. This summary includes the number of sessions completed, improvements in performance, and areas needing attention. The report is made available to both the patient and the doctor.
+
 **Stakeholders**:
 •	Patient (wants to track progress)
 •	Doctor (wants to monitor patient improvement)
 •	System Administrator (wants system functionality to work correctly)
+
 **Preconditions**:
 •	Patient is registered and has completed sessions during the week
 •	Exercise data has been recorded accurately
+
 **Postconditions**:
 •	Weekly summary report is generated and stored in the system
 •	Notifications may be sent to the patient and doctor that the report is available
+
 **Triggers**:
 •	End of the week or doctor/patient request for the weekly summary
+
 **Basic Flow**:
 1.	System collects exercise data for the patient during the week.
 2.	System analyzes performance metrics and progress.
 3.	System generates a summary report.
 4.	Report is stored in the system.
 5.	Notification is sent to patient and/or doctor that the summary is available.
+
 **Alternative Flows**:
 •	If data is missing for some sessions, the report indicates incomplete data.
 
@@ -488,25 +510,33 @@ The system automatically collects data from patients’ exercise sessions and ge
 Doctor – main actor who views the data
 Patient – source of the exercise data
 System Administrator – ensures system functions properly
+
 **Scope**: RehabEdge – Remote Physical Therapy
+
 **Brief Description**:
 The doctor can access a patient’s historical exercise data, including completed sessions, performance trends, and missed activities. This helps in assessing progress and adjusting treatment plans.
+
 **Stakeholders**:
 •	Doctor (wants to monitor and analyze patient’s past performance)
 •	Patient (wants accurate history to be available)
 •	System Administrator (wants reliable functionality)
+
 **Preconditions**:
 •	Doctor is logged into the system
 •	Patient profile exists with stored exercise data
+
 **Postconditions**:
 •	Historical exercise data is retrieved and displayed to the doctor
+
 **Triggers**:
 •	Doctor selects a patient’s profile and requests historical data
+
 **Basic Flow**:
 1.	Doctor logs into the system.
 2.	Doctor searches for a specific patient.
 3.	System retrieves stored exercise history.
 4.	Doctor views the historical exercise data in a readable format (charts, tables, summaries).
+
 **Alternative Flow**:
 •	If no historical data exists, the system displays a “No Data Available” message.
 
