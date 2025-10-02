@@ -601,32 +601,51 @@ The doctor can access a patient’s historical exercise data, including complete
 ## Use Case 16: Assign Personalized Exercise Plan
 <img width="870" height="622" alt="image" src="https://github.com/user-attachments/assets/d98a65ce-fe72-4170-958a-be0d860dfb00" />
 
-Actors:
+**Actors**:
+
 Doctor (primary), Patient (secondary), System Administrator (support)
-Scope:
-RehabEdge – Remote Physical Therapy
-Brief Description:
+
+**Scope**: RehabEdge – Remote Physical Therapy
+
+**Brief Description**:
+
 Doctor creates or updates an individualized exercise plan for a patient based on their medical condition and therapy goals.
-Stakeholders:
-Doctor – wants to design appropriate therapy plans
-Patient – wants to receive personalized care
-System Administrator – ensures system works properly
-Preconditions:
-Doctor is logged into the system
-Patient profile exists
-Postconditions:
-Exercise plan is saved in the system and visible to patient
-Notifications sent to patient
-Triggers:
-Doctor selects a patient to assign a new exercise plan
-Basic Flow:
+
+**Stakeholders**:
+
+* Doctor – wants to design appropriate therapy plans
+
+* Patient – wants to receive personalized care
+
+* System Administrator – ensures system works properly
+
+**Preconditions**:
+
+* Doctor is logged into the system
+
+* Patient profile exists
+
+**Postconditions**:
+
+* Exercise plan is saved in the system and visible to patient
+
+* Notifications sent to patient
+**Triggers**:
+
+* Doctor selects a patient to assign a new exercise plan
+
+* Basic Flow:
+
 - Doctor logs into system
 - Doctor selects a patient profile
 - Doctor creates/updates an exercise plan (type, reps, schedule)
 - System validates inputs and saves plan
 - Notification sent to patient
-Extensions / Alternative Flows:
+
+**Extensions / Alternative Flows**:
+
 - 3a: Patient profile incomplete → System requests missing details
+
 - 4a: Schedule conflict detected → Suggests alternative times
 
 # Use Case 17 : The system SHOULD notify patients about upcoming virtual appointments.
