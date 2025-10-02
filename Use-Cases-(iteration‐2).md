@@ -407,18 +407,22 @@ Extensions:
 
 **Stakeholders**:
 •	System Administrator: Ensures security compliance.
+
 •	Users: Their passwords are protected from unauthorized access.
 
 **Preconditions**:
 •	User account exists.
+
 •	Password is being created or updated.
 
 **Postconditions**:
 •	Password stored securely in hashed/encrypted form.
+
 •	Plain text password is never retrievable.
 
 **Triggers**:
 •	User creates a new account.
+
 •	User updates their password.
 
 **Basic Flow**:
@@ -444,15 +448,19 @@ The system automatically generates visual progress reports (charts, graphs, summ
 
 **Preconditions**:
 •	Patient has an account and therapy sessions recorded.
+
 •	Doctor has access to assigned patients.
+
 •	System is operational and has stored session data.
 
 **Postconditions**:
 •	Visual report is generated and available for viewing.
+
 •	Reports may be downloadable or printable.
 
 **Triggers**:
 •	Patient or doctor requests a report.
+
 •	Scheduled automatic report generation (optional).
 
 **Basic Flow**:
@@ -464,11 +472,11 @@ The system automatically generates visual progress reports (charts, graphs, summ
 
 Alternative / Extension Flows
 
-3a. Missing Data
+* 3a. Missing Data
 
-If session data is incomplete or missing, the system generates a partial report.
+* If session data is incomplete or missing, the system generates a partial report.
 
-The report includes a warning that some sessions are unavailable.
+* The report includes a warning that some sessions are unavailable.
 
 # Use Case 14: The system SHOULD generate a weekly summary of patient progress
 ## Use Case Name: Generate Weekly Patient Progress Summary
@@ -486,15 +494,19 @@ The system automatically collects data from patients’ exercise sessions and ge
 
 **Stakeholders**:
 •	Patient (wants to track progress)
+
 •	Doctor (wants to monitor patient improvement)
+
 •	System Administrator (wants system functionality to work correctly)
 
 **Preconditions**:
 •	Patient is registered and has completed sessions during the week
+
 •	Exercise data has been recorded accurately
 
 **Postconditions**:
 •	Weekly summary report is generated and stored in the system
+
 •	Notifications may be sent to the patient and doctor that the report is available
 
 **Triggers**:
@@ -526,11 +538,14 @@ The doctor can access a patient’s historical exercise data, including complete
 
 **Stakeholders**:
 •	Doctor (wants to monitor and analyze patient’s past performance)
+
 •	Patient (wants accurate history to be available)
+
 •	System Administrator (wants reliable functionality)
 
 **Preconditions**:
 •	Doctor is logged into the system
+
 •	Patient profile exists with stored exercise data
 
 **Postconditions**:
