@@ -32,9 +32,9 @@
 
 **Extensions:**
 
-3a. Invalid or missing details → system shows error and requests correction.
+* 3a. Invalid or missing details → system shows error and requests correction.
 
-4a. Email already exists → system rejects and suggests login.
+* 4a. Email already exists → system rejects and suggests login.
 
 # Use Case 2 : The system SHALL allow patients to update their personal account details.
 
@@ -58,24 +58,24 @@
 
 **Basic Flow**:
 
-	* Patient logs in.
+1. Patient logs in.
 
- 	* Patient selects "Update Account."
+2. Patient selects "Update Account."
 
-        * System displays current details.
+3. System displays current details.
 
-        * Patient edits details.
+4. Patient edits details.
 
-        * System validates input.
+5. System validates input.
 
-        * System saves updated details.
+6. System saves updated details.
 
-        * Confirmation is shown.
+7. Confirmation is shown.
 
 Extensions:
-•	5a. Invalid details entered → system prompts correction.
+* 5a. Invalid details entered → system prompts correction.
 
-•	6a. System error → update not saved, error shown.
+* 6a. System error → update not saved, error shown.
 
 # Use Case 3: The system SHALL allow patients to change their account password.
 ## Use Case 3: Patient Changes Password
@@ -111,10 +111,10 @@ Extensions:
 
 7.	Confirmation displayed.
 
-    ** Extensions**:
-        4a. Old password incorrect → system rejects request.
+** Extensions**:
+* 4a. Old password incorrect → system rejects request.
 
-	5a. New password weak → system requests stronger password.
+* 5a. New password weak → system requests stronger password.
 
 # Use Case 4 : The system SHALL allow patients to securely delete their account.
 ## Use Case 4: Patient Deletes Account
@@ -148,11 +148,10 @@ Extensions:
 
 6.	Confirmation shown and session ends.
 
-      **Extensions**:
+**Extensions**:
+* 3a. Patient cancels → deletion aborted.
 
-	3a. Patient cancels → deletion aborted.
-
-        4a. System error → account not deleted, error shown.
+* 4a. System error → account not deleted, error shown.
 
 # Use Case 5: The system SHALL allow doctors to create accounts.
 ## Use Case 5: Doctor Creates Account
@@ -186,11 +185,10 @@ Extensions:
 
 6.	Confirmation displayed.
 
-      Extensions:
+**Extensions**:
+* 3a. Invalid or missing details → system shows error.
 
-o	3a. Invalid or missing details → system shows error.
-
-o	4a. Verification fails → account not created.
+* 4a. Verification fails → account not created.
 
 # Use Case 6: The system SHALL authenticate user credentials using encryption
 ## Use Case 6: Authenticate User Credentials
