@@ -46,7 +46,7 @@ o	AI models running on the Edge device should be updateable without reinstalling
 
 o	The system code should be modular so new features (e.g., new types of exercises) can be added easily.
 
-##8.	Privacy & Compliance
+## 8.	Privacy & Compliance
 
 o	Only authorized doctors can see patient exercise data.
 
