@@ -601,9 +601,7 @@ The doctor can access a patient’s historical exercise data, including complete
 ## Use Case 16: Assign Personalized Exercise Plan
 <img width="870" height="622" alt="image" src="https://github.com/user-attachments/assets/d98a65ce-fe72-4170-958a-be0d860dfb00" />
 
-**Actors**:
-
-Doctor (primary), Patient (secondary), System Administrator (support)
+**Actors**: Doctor (primary), Patient (secondary), System Administrator (support)
 
 **Scope**: RehabEdge – Remote Physical Therapy
 
@@ -630,11 +628,12 @@ Doctor creates or updates an individualized exercise plan for a patient based on
 * Exercise plan is saved in the system and visible to patient
 
 * Notifications sent to patient
+
 **Triggers**:
 
 * Doctor selects a patient to assign a new exercise plan
 
-* Basic Flow:
+**Basic Flow**:
 
 - Doctor logs into system
 - Doctor selects a patient profile
@@ -652,125 +651,194 @@ Doctor creates or updates an individualized exercise plan for a patient based on
 ## Use Case 17: Notify Patients of Virtual Appointments
 <img width="869" height="517" alt="image" src="https://github.com/user-attachments/assets/b68a06ed-0d56-4a43-9567-36f5db44bb36" />
 
-Actors:
-System (primary), Patient (secondary), Doctor (reference actor)
-Scope:
-RehabEdge – Remote Physical Therapy
-Brief Description:
-System automatically reminds patients of upcoming scheduled virtual appointments via notifications.
-Stakeholders:
-Patient – wants timely reminders
-Doctor – expects patient attendance
-System Administrator – ensures notification system works
-Preconditions:
-Appointment scheduled in system
-Patient has valid contact details
-Postconditions:
-Notification sent to patient
-Patient can confirm or reschedule
-Triggers:
-Appointment time approaches (e.g., 24 hours or 1 hour before)
-Basic Flow:
+**Actors**: System (primary), Patient (secondary), Doctor (reference actor)
+
+**Scope**: RehabEdge – Remote Physical Therapy
+
+**Brief Description**:
+
+* System automatically reminds patients of upcoming scheduled virtual appointments via notifications.
+
+**Stakeholders**:
+
+* Patient – wants timely reminders
+
+* Doctor – expects patient attendance
+
+* System Administrator – ensures notification system works
+
+**Precondition**:
+
+* Appointment scheduled in system
+
+* Patient has valid contact details
+
+**Postconditions**:
+
+* Notification sent to patient
+
+* Patient can confirm or reschedule
+
+**Triggers**:
+
+* Appointment time approaches (e.g., 24 hours or 1 hour before)
+
+**Basic Flow**:
+
 - System checks upcoming appointments
 - System generates reminder message
 - Notification delivered to patient
 - Patient acknowledges reminder
-Extensions / Alternative Flows:
+
+**Extensions / Alternative Flows**:
+
 - 3a: Invalid contact details → Notification fails, system logs error
+
 - 4a: Patient chooses to reschedule → Appointment updated
  
 # Use Case 18 : The system MAY allow patients to schedule virtual appointments with doctors.
 ## Use Case 18: Patient Schedules Virtual Appointment
 <img width="884" height="520" alt="image" src="https://github.com/user-attachments/assets/71215cfc-f070-4d3f-915e-fa33f9c30239" />
 
-Actors:
-Patient (primary), Doctor (secondary), System Administrator
-Scope:
-RehabEdge – Remote Physical Therapy
-Brief Description:
-Patients can request and schedule virtual appointments with available doctors.
-Stakeholders:
-Patient – wants to book appointments easily
-Doctor – wants to manage schedule effectively
-System Administrator – ensures calendar availability works
-Preconditions:
-Patient is logged in
-Doctor availability is published
-Postconditions:
-Appointment booked and saved in system
-Notifications sent to doctor and patient
-Triggers:
-Patient selects 'Schedule Appointment' option
-Basic Flow:
+**Actors**: Patient (primary), Doctor (secondary), System Administrator
+
+**Scope**: RehabEdge – Remote Physical Therapy
+
+**Brief Description**:
+
+* Patients can request and schedule virtual appointments with available doctors.
+
+**Stakeholders**:
+
+* Patient – wants to book appointments easily
+
+* Doctor – wants to manage schedule effectively
+
+* System Administrator – ensures calendar availability works
+
+**Preconditions**:
+
+* Patient is logged in
+
+* Doctor availability is published
+
+**Postconditions**:
+
+* Appointment booked and saved in system
+
+* Notifications sent to doctor and patient
+
+**Triggers**:
+
+* Patient selects 'Schedule Appointment' option
+
+**Basic Flow**:
+
 - Patient logs into system
 - Patient selects 'Schedule Appointment'
 - System displays available doctor slots
 - Patient selects preferred slot
 - System confirms booking and sends notifications
-Extensions / Alternative Flows:
+
+**Extensions / Alternative Flows**:
+
 - 3a: No slots available → System suggests alternatives
+
 - 5a: Doctor rejects request → Patient notified with reschedule option
 
 # Use Case 19: The system MAY allow patients to manually log completed exercises.
 ## Use Case 19: Patient Logs Completed Exercises
 <img width="888" height="521" alt="image" src="https://github.com/user-attachments/assets/c4718118-0f6e-4763-92d4-23f567e73869" />
 
-Actors:
-Patient (primary), 
-System Administrator (secondary)
-Scope:
-RehabEdge – Remote Physical Therapy
-Brief Description:
-Patient records their exercise completion manually in the system.
-Stakeholders:
-Patient – wants to track daily exercise
-Doctor – uses logs for monitoring progress
-System Administrator – ensures data is recorded properly
-Preconditions:
-Patient is logged in
-Exercise plan assigned
-Postconditions:
-Exercise completion recorded in patient history
-Triggers:
-Patient selects 'Log Exercise' option
-Basic Flow:
+**Actors**: Patient (primary), System Administrator (secondary)
+
+**Scope**: RehabEdge – Remote Physical Therapy
+
+**Brief Description**:
+
+* Patient records their exercise completion manually in the system.
+
+**Stakeholders**:
+
+* Patient – wants to track daily exercise
+
+* Doctor – uses logs for monitoring progress
+
+* System Administrator – ensures data is recorded properly
+
+**Preconditions**:
+
+* Patient is logged in
+
+* Exercise plan assigned
+
+**Postconditions**:
+
+* Exercise completion recorded in patient history
+
+**Triggers**:
+
+* Patient selects 'Log Exercise' option
+
+**Basic Flow**:
+
 - Patient logs into system
 - Patient selects assigned exercise
 - Patient enters completion details (sets, reps, date/time)
 - System validates and saves entry
 - Updated progress shown in dashboard
-Extensions / Alternative Flows:
+
+**Extensions / Alternative Flows**:
+
 - 3a: Patient enters invalid data → System prompts correction
+
 - 4a: System error → Exercise not saved, error displayed
 
 # Use Case 20 : The system MAY allow patients to share progress reports with caregivers or family members.
 ## Use Case 20: Share Progress Report
 <img width="874" height="515" alt="image" src="https://github.com/user-attachments/assets/747c18b1-fbc3-4247-b7c0-6ce7924d8a0e" />
 
-Actors:
-Patient (primary), Caregiver/Family Member (secondary), System Administrator (support)
-Scope:
-RehabEdge – Remote Physical Therapy
-Brief Description:
-Patient can share progress reports (weekly/monthly summaries) with caregivers or family members.
-Stakeholders:
-Patient – wants family support
-Caregiver/Family – wants to monitor patient progress
-Doctor – ensures reports are consistent with treatment
-Preconditions:
-Patient has generated progress report
-Patient is logged in
-Postconditions:
-Report shared with selected caregiver(s)
-Triggers:
-Patient selects 'Share Report' option
-Basic Flow:
+**Actors**: Patient (primary), Caregiver/Family Member (secondary), System Administrator (support)
+
+**Scope**: RehabEdge – Remote Physical Therapy
+
+**Brief Description**:
+
+* Patient can share progress reports (weekly/monthly summaries) with caregivers or family members.
+
+**Stakeholders**:
+
+* Patient – wants family support
+
+* Caregiver/Family – wants to monitor patient progress
+
+* Doctor – ensures reports are consistent with treatment
+
+**Preconditions**:
+
+* Patient has generated progress report
+
+* Patient is logged in
+
+**Postconditions**:
+
+* Report shared with selected caregiver(s)
+
+**Triggers**:
+
+* Patient selects 'Share Report' option
+
+**Basic Flow**:
+
 - Patient logs into system
 - Patient selects 'Share Progress Report'
 - Patient enters caregiver email/contact
 - System shares report securely (link/email)
 - Caregiver receives report notification
-Extensions / Alternative Flows:
+
+**Extensions / Alternative Flows**:
+
 - 3a: Invalid contact info → System shows error
+
 - 4a: Permission revoked → Report access disabled
 
