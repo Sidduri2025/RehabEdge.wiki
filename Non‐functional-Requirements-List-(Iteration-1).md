@@ -34,7 +34,7 @@ o	The mobile app must be easy to use for elderly patients, with clear buttons, r
 
 o	Feedback should be displayed in simple terms (e.g., “straighten your back”) rather than only technical scores.
 
-##6. 	Scalability
+## 6. 	Scalability
 
 o	The platform should support hundreds of patients and doctors as adoption grows.
 
