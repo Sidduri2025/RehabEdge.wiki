@@ -2,36 +2,61 @@
 ## Use Case : Patient Creates Account
 <img width="665" height="440" alt="image" src="https://github.com/user-attachments/assets/7601b3cb-bcd0-43a9-a54b-ea69c0aa10c0" />
 
-Actor : Patient
-Scope: Account Management System
-Brief: Patient registers a new account by providing required details.
-Stakeholders: Patient, System Administrator (ensures system availability).
-Preconditions: Patient does not already have an existing account.
-Postconditions: A new patient account is successfully created.
-Trigger: Patient selects "Create Account."
-Basic Flow:
+**Actor** : Patient
+
+**Scope**: Account Management System
+
+**Brief**: Patient registers a new account by providing required details.
+
+**Stakeholders**: Patient, System Administrator (ensures system availability).
+
+**Preconditions**: Patient does not already have an existing account.
+
+**Postconditions**: A new patient account is successfully created.
+
+**Trigger**: Patient selects "Create Account."
+
+**Basic Flow:**
+
 * Patient selects "Create Account."
+
 * System prompts for personal details (name, email, password).
+
 * Patient enters details and submits.
+
 * System validates input.
+
 * System creates a new patient account.
+
 * Confirmation message is displayed.
-Extensions:
+
+**Extensions:**
+
 3a. Invalid or missing details → system shows error and requests correction.
+
 4a. Email already exists → system rejects and suggests login.
 
 # Use Case 2 : The system SHALL allow patients to update their personal account details.
+
 ## Use Case : Patient Updates Account Details
+
 <img width="842" height="448" alt="image" src="https://github.com/user-attachments/assets/686bf40f-f453-496b-a911-105e9c04ce08" />
 
-Actors: Patient
-Scope: Account Management System
-Brief: Patient modifies personal details like email, phone, or address.
-Stakeholders: Patient, System Administrator.
-Preconditions: Patient is logged in.
-Postconditions: Updated account details are saved.
-Trigger: Patient chooses "Update Account Details."
-Basic Flow:
+**Actors**: Patient
+
+**Scope:** Account Management System
+
+**Brief**: Patient modifies personal details like email, phone, or address.
+
+**Stakeholders:** Patient, System Administrator.
+
+**Preconditions:** Patient is logged in.
+
+**Postconditions**: Updated account details are saved.
+
+**Trigger**: Patient chooses "Update Account Details."
+
+**Basic Flow:**
 1.	Patient logs in.
 2.	Patient selects "Update Account."
 3.	System displays current details.
