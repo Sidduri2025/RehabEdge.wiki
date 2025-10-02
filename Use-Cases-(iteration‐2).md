@@ -57,6 +57,7 @@
 **Trigger**: Patient chooses "Update Account Details."
 
 **Basic Flow:**
+
 	* Patient logs in.
 
  	* Patient selects "Update Account."
@@ -109,7 +110,7 @@ Extensions:
 
 7.	Confirmation displayed.
 
-      Extensions:
+**      Extensions:**
 
 	4a. Old password incorrect → system rejects request.
 
