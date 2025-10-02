@@ -57,13 +57,14 @@
 **Trigger**: Patient chooses "Update Account Details."
 
 **Basic Flow:**
-1.	Patient logs in.
-2.	Patient selects "Update Account."
-3.	System displays current details.
-4.	Patient edits details.
-5.	System validates input.
-6.	System saves updated details.
-7.	Confirmation is shown.
+	* Patient logs in.
+ 	* Patient selects "Update Account."
+        * System displays current details.
+        * Patient edits details.
+        * System validates input.
+        * System saves updated details.
+        * Confirmation is shown.
+
 Extensions:
 •	5a. Invalid details entered → system prompts correction.
 •	6a. System error → update not saved, error shown.
@@ -72,14 +73,21 @@ Extensions:
 ## Use Case 3: Patient Changes Password
 <img width="829" height="549" alt="image" src="https://github.com/user-attachments/assets/441f8955-e180-44bf-bad5-4dd86c8e9a77" />
 
-Actors: Patient
-Scope: Account Management System
-Brief: Patient updates their account password securely.
-Stakeholders: Patient, System Administrator.
-Preconditions: Patient is logged in and remembers the old password.
-Postconditions: Password is updated successfully.
-Trigger: Patient selects "Change Password."
-Basic Flow:
+**Actors**: Patient
+
+**Scope**: Account Management System
+
+**Brief**: Patient updates their account password securely.
+
+**Stakeholders**: Patient, System Administrator.
+
+**Preconditions**: Patient is logged in and remembers the old password.
+
+**Postconditions**: Password is updated successfully.
+
+**Trigger**: Patient selects "Change Password."
+
+**Basic Flow:**
 1.	Patient logs in.
 2.	Patient selects "Change Password."
 3.	System prompts for old and new password.
@@ -87,43 +95,56 @@ Basic Flow:
 5.	System validates old password and new password rules.
 6.	System updates password.
 7.	Confirmation displayed.
+
       Extensions:
-o	4a. Old password incorrect → system rejects request.
-o	5a. New password weak → system requests stronger password.
+
+	4a. Old password incorrect → system rejects request.
+
+	5a. New password weak → system requests stronger password.
 
 # Use Case 4 : The system SHALL allow patients to securely delete their account.
 ## Use Case 4: Patient Deletes Account
 <img width="806" height="479" alt="image" src="https://github.com/user-attachments/assets/5f966b01-0ec1-4496-acc4-f0bc8d24a4de" />
 
-Actors: Patient
-Scope: Account Management System
-Brief: Patient securely deletes their account.
-Stakeholders: Patient, System Administrator.
-Preconditions: Patient is logged in.
-Postconditions: Account and related data are permanently removed.
-Trigger: Patient selects "Delete Account."
-Basic Flow:
+**Actors:** Patient
+
+**Scope**: Account Management System
+
+**Brief:** Patient securely deletes their account.
+
+**Stakeholders: **Patient, System Administrator.
+
+**Preconditions**: Patient is logged in.
+
+**Postconditions**: Account and related data are permanently removed.
+
+**Trigger**: Patient selects "Delete Account."
+
+**Basic Flow:**
+
 1.	Patient logs in.
 2.	Patient selects "Delete Account."
 3.	System asks for confirmation.
 4.	Patient confirms.
 5.	System deletes account data.
 6.	Confirmation shown and session ends.
+
       Extensions:
-o	3a. Patient cancels → deletion aborted.
-o	5a. System error → account not deleted, error shown.
+
+	3a. Patient cancels → deletion aborted.
+        4a. System error → account not deleted, error shown.
 
 # Use Case 5: The system SHALL allow doctors to create accounts.
 ## Use Case 5: Doctor Creates Account
 <img width="837" height="504" alt="image" src="https://github.com/user-attachments/assets/cfa7c7f3-05ec-4d10-a324-6850594e509f" />
 
-Actors: Doctor
-Scope: Account Management System
-Brief: Doctor registers a new account by providing required details.
-Stakeholders: Doctor, System Administrator.
-Preconditions: Doctor does not already have an existing account.
-Postconditions: A new doctor account is successfully created.
-Trigger: Doctor selects "Create Account."
+**Actors**: Doctor
+**Scope**: Account Management System
+**Brief**: Doctor registers a new account by providing required details.
+**Stakeholders**: Doctor, System Administrator.
+**Preconditions**: Doctor does not already have an existing account.
+**Postconditions**: A new doctor account is successfully created.
+**Trigger**: Doctor selects "Create Account."
 Basic Flow:
 1.	Doctor selects "Create Account."
 2.	System prompts for professional and personal details.
