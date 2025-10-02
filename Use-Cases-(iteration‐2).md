@@ -56,7 +56,7 @@
 
 **Trigger**: Patient chooses "Update Account Details."
 
-**Basic Flow:**
+**Basic Flow**:
 
 	* Patient logs in.
 
@@ -95,7 +95,8 @@ Extensions:
 
 **Trigger**: Patient selects "Change Password."
 
-**Basic Flow:**
+**Basic Flow**:
+
 1.	Patient logs in.
 
 2.	Patient selects "Change Password."
