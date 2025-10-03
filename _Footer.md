@@ -9,3 +9,4 @@
 - [Proposed Prototypes](https://github.com/Sidduri2025/RehabEdge/wiki/Proposed-Prototypes)
 - [ Use case (iteration-1) ](https://github.com/Sidduri2025/RehabEdge/wiki/Use-Cases-(Iteration-1))
 - [ Use Case (iteration-2) ](https://github.com/Sidduri2025/RehabEdge/wiki/Use-Cases-(iteration%E2%80%902))
+- [Non functional Requirements iteration 1](https://github.com/Sidduri2025/RehabEdge/wiki/Non%E2%80%90functional-Requirements-List-(Iteration-1))
