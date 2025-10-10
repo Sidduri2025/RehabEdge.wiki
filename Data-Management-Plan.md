@@ -105,3 +105,8 @@
 **Error Feedback:** Descriptive text about posture corrections needed.
 
 **Improvement Suggestion:** AI’s recommendation for better performance.
+
+# Data Management
+<img width="1108" height="654" alt="gdp" src="https://github.com/user-attachments/assets/bf29abde-b70a-4044-8012-484fc33940c6" />
+
+
