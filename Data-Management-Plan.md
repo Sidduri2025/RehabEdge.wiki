@@ -131,11 +131,11 @@
 
 ## **4.User authentication and access**
 
-## **Related Data Storage:** Patient Table, Doctor Table, Admin Table
+**Related Data Storage:** Patient Table, Doctor Table, Admin Table
 
 **Description:** Stores secure login credentials for patients, doctors, and administrators, using encryption for authentication.
 
-**## 5.Progress tracking and reporting**
+## **5.Progress tracking and reporting**
 
 **Related Data Storage:** Session Table, AI Analysis Table
 
