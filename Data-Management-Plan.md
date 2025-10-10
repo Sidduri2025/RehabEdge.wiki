@@ -8,13 +8,13 @@
 
 **Email:** The email address of the admin.
 
-**Role: **The role of the admin within the system (e.g., System Administrator, Manager).
+**Role:** The role of the admin within the system (e.g., System Administrator, Manager).
 
 ## **2. Doctor Information**
 
 **Doctor ID:** A unique identifier for each doctor.
 
-**Name: **The doctor’s full name.
+**Name:**The doctor’s full name.
 
 **Email:** The doctor’s official email address.
 
@@ -22,7 +22,7 @@
 
 **Experience:** Number of years of practice.
 
-**Password: **Encrypted login password.
+**Password:**Encrypted login password.
 
 **Availability:** Doctor’s schedule for patient consultations or remote sessions.
 
@@ -46,7 +46,7 @@
 
 ## **4. Exercise Details**
 
-**Exercise ID: **A unique identifier for each exercise.
+**Exercise ID:**A unique identifier for each exercise.
 
 **Name:** The name of the exercise.
 
@@ -76,13 +76,13 @@
 
 **Feedback Notes:** AI-generated or doctor-entered feedback.
 
-**Video Link: **Optional link to recorded or live session footage.
+**Video Link:**Optional link to recorded or live session footage.
 
 ## **6. Reminder / Notification Details**
 
 **Notification ID:** A unique identifier for each reminder or notification.
 
-**Patient ID: **The identifier for the patient receiving the notification.
+**Patient ID:**The identifier for the patient receiving the notification.
 
 **Message:** The content of the reminder or alert.
 
