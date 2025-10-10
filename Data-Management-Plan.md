@@ -147,4 +147,27 @@
 
 **Description:** Enables administrators to oversee accounts, update records, and manage doctor/patient access rights.
 
+# **Data Security Plans**
+
+## **Initial Plans to Secure Data**
+
+### **1.Access Restrictions**
+
+**User Roles:** Implement Role-Based Access Control (RBAC) to ensure that users can access only the data necessary for their roles:
+
+**Admin:** Full access to manage users, doctors, and system settings.
+
+**Doctor:** Access to patient details, therapy sessions, and reports.
+
+**Patient:** Access to personal data, assigned exercises, and AI feedback.
+
+**Authentication:** Require strong authentication (password policy, optional 2FA) for login.
+
+**Session Control:** Auto log-out after inactivity and session token validation.
+
+### **2.Data Encryption**
+
+**At Rest:** Encrypt sensitive fields like passwords, medical feedback, and contact information using AES-256 encryption.
+
+**In Transit:** All communication between mobile/web apps and the backend will use HTTPS (SSL/TLS) to prevent interception.
 
