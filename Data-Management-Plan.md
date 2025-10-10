@@ -171,7 +171,7 @@
 
 **In Transit:** All communication between mobile/web apps and the backend will use HTTPS (SSL/TLS) to prevent interception.
 
-### **3.Data Backup and Recovery: **
+### **3.Data Backup and Recovery:**
 
 Implement a data backup strategy to ensure that all data is regularly backed up and can be restored in case of data loss or a security breach.
 
