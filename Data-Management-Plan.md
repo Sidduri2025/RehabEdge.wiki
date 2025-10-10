@@ -14,7 +14,7 @@
 
 **Doctor ID:** A unique identifier for each doctor.
 
-**Name:**The doctor’s full name.
+**Name:** The doctor’s full name.
 
 **Email:** The doctor’s official email address.
 
