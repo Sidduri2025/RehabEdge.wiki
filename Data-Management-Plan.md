@@ -1,4 +1,4 @@
-# *Summary of Data to be Stored*
+# **Summary of Data to be Stored**
 
 ## **1. Admin Information**
 
