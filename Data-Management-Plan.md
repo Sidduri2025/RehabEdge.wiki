@@ -113,7 +113,7 @@
 
 ## **Initial Plans to Secure Data**
 
-### **1.Access Restrictions**
+### **1. Access Restrictions**
 
 **User Roles:** Implement Role-Based Access Control (RBAC) to ensure that users can access only the data necessary for their roles:
 
@@ -127,13 +127,13 @@
 
 **Session Control:** Auto log-out after inactivity and session token validation.
 
-### **2.Data Encryption**
+### **2. Data Encryption**
 
 **At Rest:** Encrypt sensitive fields like passwords, medical feedback, and contact information using AES-256 encryption.
 
 **In Transit:** All communication between mobile/web apps and the backend will use HTTPS (SSL/TLS) to prevent interception.
 
-### **3.Data Backup and Recovery:**
+### **3. Data Backup and Recovery:**
 
 Implement a data backup strategy to ensure that all data is regularly backed up and can be restored in case of data loss or a security breach.
 
