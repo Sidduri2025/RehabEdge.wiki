@@ -66,8 +66,6 @@
 
 **Doctor ID:** Identifier for the supervising doctor.
 
-**Exercise ID:** The identifier of the exercise being performed.
-
 **Date & Time:** When the session took place.
 
 **Duration:** The total duration of the session.
