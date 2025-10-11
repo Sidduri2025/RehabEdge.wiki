@@ -50,9 +50,9 @@
 
 **AI Pose Model Reference:** The AI model reference used for posture analysis.
 
-## **4. Session / Therapy Data**
+## **4. Session  Data**
 
-**Session ID:** A unique identifier for each therapy session.
+**Session ID:** A unique identifier for each Exercise session.
 
 **Patient ID:** Identifier for the patient performing the session.
 
@@ -96,7 +96,7 @@
 
 **Admin:** Full access to manage users, doctors, and system settings.
 
-**Doctor:** Access to patient details, therapy sessions, and reports.
+**Doctor:** Access to patient details, Exercise sessions, and reports.
 
 **Patient:** Access to personal data, assigned exercises, and AI feedback.
 
@@ -116,7 +116,7 @@ Implement a data backup strategy to ensure that all data is regularly backed up 
 
 # **Mapping of functional requirements to data storage**
 
-## **1. Patient receives daily therapy reminders**
+## **1. Patient receives daily Exercise reminders**
 
 **Related Data Storage:** Notification Table
 
