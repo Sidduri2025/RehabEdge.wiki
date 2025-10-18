@@ -174,7 +174,6 @@
 
 The ER Diagram below represents all entities, relationships, and cardinalities according to functional requirements.
 
-# Mapping of Functional Requirements to Data Storage:
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -899,7 +898,9 @@ href="file:///C:/Users/S578137/AppData/Local/Temp/msohtmlclip1/01/clip_colorsche
 div.WordSection1
 	{page:WordSection1;}
 -->
-
+</style>
+<!--[if gte mso 10]>
+<style>
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Table Normal";
@@ -921,6 +922,7 @@ div.WordSection1
 	mso-ascii-theme-font:minor-latin;
 	mso-hansi-font-family:Cambria;
 	mso-hansi-theme-font:minor-latin;}
+
 </style>
 <![endif]-->
 </head>
@@ -951,5 +953,6 @@ Share reports with caregivers | Report | Generates downloadable or shared report
 </body>
 
 </html>
+
 
 
