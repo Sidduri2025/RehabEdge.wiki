@@ -174,6 +174,9 @@
 
 The ER Diagram below represents all entities, relationships, and cardinalities according to functional requirements.
 
+<img width="1185" height="718" alt="image" src="https://github.com/user-attachments/assets/3ccc1ae8-5add-417c-bf65-916e77270a1e" />
+
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
