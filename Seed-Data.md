@@ -8,9 +8,10 @@
 ---
 
 ## Overview
-The **RehabEdge** system supports doctors and patients through remote therapy, exercise monitoring, and AI-based posture analysis.  
-To safely test these features, a complete set of seed data has been created.  
-This data simulates real-world scenarios such as user accounts, exercise plans, session logs, and AI reports — without using any production information.
+
+The **RehabEdge** system supports doctors and patients through remote therapy, exercise monitoring, and AI-based posture analysis. To safely test these features, a complete set of seed data has been created. 
+
+This data simulates real-world scenarios such as user accounts, exercise plans, session logs, and AI reports without using any production information.
 
 ---
 
@@ -95,7 +96,7 @@ SELECT COUNT(*) FROM Doctor;
 SELECT COUNT(*) FROM Patient;
 ```
 
-### Step 6:
+### Step 6: Exit MySQL
 
 ```
 
