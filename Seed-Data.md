@@ -52,4 +52,16 @@ It is committed in the main GitHub repository and verified locally using MySQL.
 
 mysql -u root -p
 
+* -u root specifies that you are logging in as the root user.
+
+* -p tells MySQL to prompt for your password.
+
+* Enter your MySQL root password and press Enter.
+
+### Step 3: Create the Database
+
+CREATE DATABASE rehabedge;
+USE rehabedge;
+
+* This creates a new database named rehabedge and switches into it.
 
