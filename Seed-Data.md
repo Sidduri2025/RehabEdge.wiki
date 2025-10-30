@@ -84,4 +84,29 @@ mysql -u root -p rehabedge < "C:\Users\S578137\Downloads\seed_data_RehabEdge.sql
 
 •	This command will execute all table creation and insert statements from the file automatically.
 
+### Step 5: Verify
+
+* Example:
+
+```
+
+SHOW TABLES;
+SELECT COUNT(*) FROM Doctor;
+SELECT COUNT(*) FROM Patient;
+```
+
+### Step 6:
+
+```
+
+Type EXIT; 
+```
+
+* to leave MySQL.
+
+### RESULT:
+
+* The database rehabedge is now created and loaded with the seed data successfully.
+
+
 
