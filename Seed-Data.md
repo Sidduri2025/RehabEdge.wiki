@@ -69,4 +69,19 @@ USE rehabedge;
 
 * This creates a new database named rehabedge and switches into it.
 
+### Step 4: Load the seed data
+
+• Download the file seed_data_RehabEdge.sql from the GitHub repository
+
+* and load it using the command:
+
+```
+
+mysql -u root -p rehabedge < "C:\Users\S578137\Downloads\seed_data_RehabEdge.sql"
+```
+
+•	Enter your root password again when prompted.
+
+•	This command will execute all table creation and insert statements from the file automatically.
+
 
