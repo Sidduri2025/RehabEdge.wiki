@@ -99,10 +99,10 @@ SELECT COUNT(*) FROM Patient;
 
 ```
 
-Type EXIT; 
+EXIT; 
 ```
 
-* to leave MySQL.
+* Type EXIT; to leave MySQL.
 
 ### RESULT:
 
