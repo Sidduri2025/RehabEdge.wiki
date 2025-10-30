@@ -50,7 +50,9 @@ It is committed in the main GitHub repository and verified locally using MySQL.
 
 ### Step 2: Log in to MySQL
 
+```
 mysql -u root -p
+```
 
 * -u root specifies that you are logging in as the root user.
 
@@ -60,8 +62,11 @@ mysql -u root -p
 
 ### Step 3: Create the Database
 
+```
 CREATE DATABASE rehabedge;
 USE rehabedge;
+```
 
 * This creates a new database named rehabedge and switches into it.
+
 
