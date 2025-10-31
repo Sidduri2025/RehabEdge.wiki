@@ -31,6 +31,21 @@ From the Functional Requirements List, the key entities identified are:
 | **Report**              | Stores generated progress reports |
 | **DataStorage**         | Stores system backup metadata |
 
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Field Name | Data Type | Description | Constraints
+-- | -- | -- | --
+UserID | Integer(10) | Unique identifier for each user | Primary Key
+Email | Varchar(255) | User’s email address | Not Null, Unique
+Password | Varchar(255) | Encrypted password | Not Null
+Role | Varchar(20) | Defines role (Doctor/Patient/Admin) | Not Null
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 ---
 
 ## Seed Data File
