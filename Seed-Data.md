@@ -25,7 +25,6 @@ From the Functional Requirements List, the key entities identified are:
 | **Doctor**              | Stores doctor profiles, specialization, and availability |
 | **Patient**             | Stores patient profiles, contact details, and assigned doctor |
 | **Exercise**            | Stores exercise catalog and AI model references |
-| **PatientExercisePlan** | Defines personalized plans (Doctor–Patient–Exercise link) |
 | **Session**             | Records session details and metadata |
 | **Notification**        | Stores reminders and alerts for patients |
 | **Report**              | Stores generated progress reports |
