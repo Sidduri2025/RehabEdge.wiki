@@ -105,7 +105,7 @@ INSERT INTO Doctor VALUES
 -   **Specialization** identifies the medical expertise area, helping
     assign suitable doctors to patients.
 
-**3. Patient**
+## 3. Patient
 
 
 | Field Name         | Data Type     | Description                                      | Constraints                          |
@@ -140,7 +140,7 @@ Mehta\',\'1997-03-04\',\'+1-425-555-0142\',102,\'Weekly\');
     reminders (e.g., SMS or Email), supporting personalized
     communication.
 
-**4. Exercise**
+## 4. Exercise
 
 | Field Name       | Data Type     | Description                                   | Constraints |
 |------------------|---------------|-----------------------------------------------|--------------|
@@ -173,7 +173,7 @@ stability\',\'Knee\',\'Easy\',\'pose-v2.1-knee\');
 -   **DifficultyLevel** categorizes exercises by intensity to match the
     patient's physical condition and progress stage.
 
-**5. SessionData**
+## 5. SessionData
 
 
 | Field Name     | Data Type     | Description                   | Constraints                      |
@@ -210,7 +210,7 @@ hold times consistent\',NULL);
 -   **Status** tracks whether the patient has viewed the message,
     supporting effective communication and follow-up monitoring.
 
-**6. NotificationDetails**
+## 6. NotificationDetails
 
 
 | Field Name      | Data Type     | Description                  | Constraints                     |
@@ -244,7 +244,7 @@ today.\',\'Email\',\'Pending\',\'2025-10-26 08:00:00\');
 -   **Status** indicates whether the notification has been sent, read,
     or is still pending, helping track message delivery and engagement.
 
-**7. Report**
+## 7. Report
 
 
 | Field Name     | Data Type     | Description                 | Constraints                      |
@@ -282,7 +282,7 @@ week\',\'87,89,91\',92,\'https://app.rehabedge/reports/702\');
     prescribed therapy plan, supporting evaluation of treatment
     effectiveness.
 
-**8. DataStorage**
+## 8. DataStorage
 
 
 | Field Name       | Data Type     | Description                   | Constraints |
