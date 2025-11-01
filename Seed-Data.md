@@ -43,6 +43,27 @@ It is committed in the main GitHub repository and verified locally using MySQL.
 
 ---
 
+## 1. UserCredentials:
+
+
+| Field Name | Data Type | Description | Constraints |
+|-------------|------------|--------------|--------------|
+| UserID | Integer(10) | Unique identifier for each user | Primary Key |
+| Email | Varchar(255) | User’s email address | Not Null, Unique |
+| Password | Varchar(255) | Encrypted password | Not Null |
+| Role | Varchar(20) | Defines role (Doctor/Patient/Admin) | Not Null |
+
+### Seed Data Insertion:
+
+```sql
+INSERT INTO UserCredentials VALUES
+(1,'priya.sharma@rehabedge.com','hash$priyaa1','salt$1','Doctor',TRUE),
+(2,'arjun.rao@rehabedge.com','hash$arjuna2','salt$2','Doctor',TRUE),
+(3,'aarav.patel@rehabedge.com','hash$aaravp3','salt$3','Patient',FALSE),
+(4,'diya.mehta@rehabedge.com','hash$diyam4','salt$4','Patient',FALSE),
+(5,'admin.ops@rehabedge.com','hash$admin5','salt$5','Admin',TRUE);
+```
+
 ## Loading Instructions (MySQL Only)
 
 > **Note:** Ensure MySQL is installed on your computer before proceeding.
