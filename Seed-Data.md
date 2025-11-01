@@ -72,28 +72,17 @@ INSERT INTO UserCredentials VALUES
 -   **Email** addresses are unique to prevent duplicate account
     creation.
 
-2.  **Doctor**
+ ## 2. Doctor
 
-  ------------------------------------------------------------------------------------
-  **Field Name**   **Data Type**  **Description**           **Constraints**
-  ---------------- -------------- ------------------------- --------------------------
-  DoctorID         Integer(10)    Unique identifier for     Primary Key
-                                  doctor                    
+| Field Name     | Data Type     | Description                                   | Constraints                          |
+|----------------|---------------|-----------------------------------------------|--------------------------------------|
+| DoctorID       | Integer(10)   | Unique identifier for doctor                  | Primary Key                          |
+| Name           | Varchar(255)  | Full name of doctor                           | Not Null                             |
+| Specialization | Varchar(255)  | Doctor’s area of expertise                    | Not Null                             |
+| Experience     | Integer(10)   | Years of experience                           |                                      |
+| Availability   | Integer(10)   | Availability status (e.g., 1=Available, 0=Unavailable) |                                      |
+| UserID         | Integer(10)   | Links to UserCredentials                      | Foreign Key (UserCredentials.UserID) |
 
-  Name             Varchar(255)   Full name of doctor       Not Null
-
-  Specialization   Varchar(255)   Doctor's area of          Not Null
-                                  expertise                 
-
-  Experience       Integer(10)    Years of experience       
-
-  Availability     Integer(10)    Availability status       
-                                  (e.g., 1=Available,       
-                                  0=Unavailable)            
-
-  UserID           Integer(10)    Links to UserCredentials  Foreign Key
-                                                            (UserCredentials.UserID)
-  ------------------------------------------------------------------------------------
 
 **Seed data Insertion:**
 
@@ -118,29 +107,17 @@ INSERT INTO Doctor VALUES
 
 **3. Patient**
 
-  ------------------------------------------------------------------------------------
-  **Field Name**       **Data Type**  **Description**       **Constraints**
-  -------------------- -------------- --------------------- --------------------------
-  PatientID            Integer(10)    Unique identifier for Primary Key
-                                      patient               
 
-  Name                 Varchar(255)   Full name of patient  Not Null
+| Field Name         | Data Type     | Description                                      | Constraints                          |
+|--------------------|---------------|--------------------------------------------------|--------------------------------------|
+| PatientID          | Integer(10)   | Unique identifier for patient                    | Primary Key                          |
+| Name               | Varchar(255)  | Full name of patient                             | Not Null                             |
+| DateOfBirth        | Integer(10)   | Patient’s birth date (or stored as Date)         |                                      |
+| Contact            | Integer(10)   | Patient’s contact number                         |                                      |
+| AssignedDoctorID   | Integer(10)   | Doctor assigned to this patient                  | Foreign Key (Doctor.DoctorID)        |
+| ReminderPreference | Varchar(255)  | Preferred method for reminders (SMS/Email)       |                                      |
+| UserID             | Integer(10)   | Links to user credentials                        | Foreign Key (UserCredentials.UserID) |
 
-  DateOfBirth          Integer(10)    Patient's birth date  
-                                      (or stored as Date)   
-
-  Contact              Integer(10)    Patient's contact     
-                                      number                
-
-  AssignedDoctorID     Integer(10)    Doctor assigned to    Foreign Key
-                                      this patient          (Doctor.DoctorID)
-
-  ReminderPreference   Varchar(255)   Preferred method for  
-                                      reminders (SMS/Email) 
-
-  UserID               Integer(10)    Links to user         Foreign Key
-                                      credentials           (UserCredentials.UserID)
-  ------------------------------------------------------------------------------------
 
 **Seed Data Insertion:**
 
@@ -165,23 +142,15 @@ Mehta\',\'1997-03-04\',\'+1-425-555-0142\',102,\'Weekly\');
 
 **4. Exercise**
 
-  ---------------------------------------------------------------------------------------
-  **Field Name**     **Data Type**  **Description**                     **Constraints**
-  ------------------ -------------- ----------------------------------- -----------------
-  ExerciseID         Integer(10)    Unique identifier for each exercise Primary Key
+| Field Name       | Data Type     | Description                                   | Constraints |
+|------------------|---------------|-----------------------------------------------|--------------|
+| ExerciseID       | Integer(10)   | Unique identifier for each exercise           | Primary Key  |
+| Name             | Varchar(255)  | Exercise name                                 | Not Null     |
+| Description      | Varchar(255)  | Description of the exercise                   |              |
+| TargetBodyPart   | Varchar(255)  | Body part targeted by the exercise            |              |
+| DifficultyLevel  | Varchar(255)  | Difficulty (Beginner, Intermediate, Advanced) |              |
+| AIModelReference | Varchar(255)  | Reference to AI model used for tracking       |              |
 
-  Name               Varchar(255)   Exercise name                       Not Null
-
-  Description        Varchar(255)   Description of the exercise         
-
-  TargetBodyPart     Varchar(255)   Body part targeted by the exercise  
-
-  DifficultyLevel    Varchar(255)   Difficulty (Beginner, Intermediate, 
-                                    Advanced)                           
-
-  AIModelReference   Varchar(255)   Reference to AI model used for      
-                                    tracking                            
-  ---------------------------------------------------------------------------------------
 
 **Seed Data Insertion:**
 
@@ -206,35 +175,19 @@ stability\',\'Knee\',\'Easy\',\'pose-v2.1-knee\');
 
 **5. SessionData**
 
-  --------------------------------------------------------------------------------
-  **Field Name**  **Data Type**  **Description**        **Constraints**
-  --------------- -------------- ---------------------- --------------------------
-  SessionID       Integer(10)    Unique identifier for  Primary Key
-                                 session                
 
-  PatientID       Integer(10)    Linked patient ID      Foreign Key
-                                                        (Patient.PatientID)
+| Field Name     | Data Type     | Description                   | Constraints                      |
+|----------------|---------------|--------------------------------|----------------------------------|
+| SessionID      | Integer(10)   | Unique identifier for session  | Primary Key                      |
+| PatientID      | Integer(10)   | Linked patient ID              | Foreign Key (Patient.PatientID)  |
+| DoctorID       | Integer(10)   | Linked doctor ID               | Foreign Key (Doctor.DoctorID)    |
+| ExerciseID     | Integer(10)   | Linked exercise ID             | Foreign Key (Exercise.ExerciseID)|
+| DateTime       | Integer(10)   | Date and time of session       |                                  |
+| Duration       | Integer(10)   | Duration in minutes            |                                  |
+| AccuracyScore  | Integer(10)   | AI accuracy score for posture  |                                  |
+| FeedbackNotes  | Varchar(255)  | Doctor’s feedback notes        |                                  |
+| VideoLink      | Varchar(255)  | Link to recorded session       |                                  |
 
-  DoctorID        Integer(10)    Linked doctor ID       Foreign Key
-                                                        (Doctor.DoctorID)
-
-  ExerciseID      Integer(10)    Linked exercise ID     Foreign Key
-                                                        (Exercise.ExerciseID)
-
-  DateTime        Integer(10)    Date and time of       
-                                 session                
-
-  Duration        Integer(10)    Duration in minutes    
-
-  AccuracyScore   Integer(10)    AI accuracy score for  
-                                 posture                
-
-  FeedbackNotes   Varchar(255)   Doctor's feedback      
-                                 notes                  
-
-  VideoLink       Varchar(255)   Link to recorded       
-                                 session                
-  --------------------------------------------------------------------------------
 
 **Seed Data Insertion:**
 
@@ -259,25 +212,16 @@ hold times consistent\',NULL);
 
 **6. NotificationDetails**
 
-  ---------------------------------------------------------------------------------
-  **Field Name**   **Data Type**  **Description**           **Constraints**
-  ---------------- -------------- ------------------------- -----------------------
-  NotificationID   Integer(10)    Unique identifier for     Primary Key
-                                  notification              
 
-  PatientID        Integer(10)    Linked patient ID         Foreign Key
-                                                            (Patient.PatientID)
+| Field Name      | Data Type     | Description                  | Constraints                     |
+|-----------------|---------------|------------------------------|---------------------------------|
+| NotificationID  | Integer(10)   | Unique identifier for notification | Primary Key                |
+| PatientID       | Integer(10)   | Linked patient ID            | Foreign Key (Patient.PatientID) |
+| Message         | Varchar(255)  | Notification content         | Not Null                        |
+| Type            | Varchar(255)  | Notification type (Reminder/Alert) |                                 |
+| Status          | Varchar(255)  | Read/Unread status           |                                 |
+| ScheduledTime   | Integer(10)   | Time notification is scheduled |                                 |
 
-  Message          Varchar(255)   Notification content      Not Null
-
-  Type             Varchar(255)   Notification type         
-                                  (Reminder/Alert)          
-
-  Status           Varchar(255)   Read/Unread status        
-
-  ScheduledTime    Integer(10)    Time notification is      
-                                  scheduled                 
-  ---------------------------------------------------------------------------------
 
 **Seed Data Insertion:**
 
@@ -302,28 +246,17 @@ today.\',\'Email\',\'Pending\',\'2025-10-26 08:00:00\');
 
 **7. Report**
 
-  -------------------------------------------------------------------------------
-  **Field Name**   **Data Type**  **Description**       **Constraints**
-  ---------------- -------------- --------------------- -------------------------
-  ReportID         Integer(10)    Unique identifier for Primary Key
-                                  report                
 
-  PatientID        Integer(10)    Linked patient        Foreign Key
-                                                        (Patient.PatientID)
+| Field Name     | Data Type     | Description                 | Constraints                      |
+|----------------|---------------|------------------------------|----------------------------------|
+| ReportID       | Integer(10)   | Unique identifier for report | Primary Key                      |
+| PatientID      | Integer(10)   | Linked patient               | Foreign Key (Patient.PatientID)  |
+| DoctorID       | Integer(10)   | Linked doctor                | Foreign Key (Doctor.DoctorID)    |
+| GeneratedDate  | Integer(10)   | Date report generated        |                                  |
+| SummaryText    | Varchar(255)  | Summary of progress          |                                  |
+| AccuracyTrend  | Varchar(255)  | Trend in exercise accuracy   |                                  |
+| AdherenceScore | Integer(10)   | Score for patient adherence  |                                  |
 
-  DoctorID         Integer(10)    Linked doctor         Foreign Key
-                                                        (Doctor.DoctorID)
-
-  GeneratedDate    Integer(10)    Date report generated 
-
-  SummaryText      Varchar(255)   Summary of progress   
-
-  AccuracyTrend    Varchar(255)   Trend in exercise     
-                                  accuracy              
-
-  AdherenceScore   Integer(10)    Score for patient     
-                                  adherence             
-  -------------------------------------------------------------------------------
 
 **Seed Data Insertion:**
 
@@ -351,22 +284,16 @@ week\',\'87,89,91\',92,\'https://app.rehabedge/reports/702\');
 
 **8. DataStorage**
 
-  -------------------------------------------------------------------------------
-  **Field Name**     **Data Type**  **Description**             **Constraints**
-  ------------------ -------------- --------------------------- -----------------
-  StorageID          Integer(10)    Unique identifier for       Primary Key
-                                    backup                      
 
-  BackupDate         Integer(10)    Date of system backup       
+| Field Name       | Data Type     | Description                   | Constraints |
+|------------------|---------------|--------------------------------|--------------|
+| StorageID        | Integer(10)   | Unique identifier for backup   | Primary Key  |
+| BackupDate       | Integer(10)   | Date of system backup          |              |
+| FilePath         | Varchar(255)  | Path where backup is stored    |              |
+| EncryptionStatus | Varchar(255)  | Encryption applied (Yes/No)    |              |
+| BackupType       | Varchar(255)  | Full or Incremental backup     |              |
+| ResponsibleAdmin | Varchar(255)  | Admin who handled backup       |              |
 
-  FilePath           Varchar(255)   Path where backup is stored 
-
-  EncryptionStatus   Varchar(255)   Encryption applied (Yes/No) 
-
-  BackupType         Varchar(255)   Full or Incremental backup  
-
-  ResponsibleAdmin   Varchar(255)   Admin who handled backup    
-  -------------------------------------------------------------------------------
 
 **Seed Data Insertion:**
 
