@@ -8,7 +8,7 @@ https://github.com/Sidduri2025/RehabEdge/wiki/Functional-Requirements-List(Itera
 
 ## Overview:
 
-* The RehabEdge application is a mobile and web-based platform designed to support patients in performing their prescribed physical therapy exercises effectively at home. Many patients struggle to maintain correct posture, remember exercise routines, or stay consistent between clinic visits.
+* The RehabEdge application is a mobile based platform designed to support patients in performing their prescribed physical therapy exercises effectively at home. Many patients struggle to maintain correct posture, remember exercise routines, or stay consistent between clinic visits.
 
 * RehabEdge addresses these challenges through the integration of edge-based AI technology, which uses the device’s camera to analyze patient movements in real time and provide posture correction feedback.
 
