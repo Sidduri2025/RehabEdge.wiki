@@ -113,7 +113,7 @@ INSERT INTO Doctor VALUES
 | PatientID          | Integer(10)   | Unique identifier for patient                    | Primary Key                          |
 | Name               | Varchar(255)  | Full name of patient                             | Not Null                             |
 | DateOfBirth        | Integer(10)   | Patient’s birth date (or stored as Date)         |                                      |
-| Contact            | Integer(10)   | Patient’s contact number                         |                                      |
+| Contact            | Varchar(10)   | Patient’s contact number                         |                                      |
 | AssignedDoctorID   | Integer(10)   | Doctor assigned to this patient                  | Foreign Key (Doctor.DoctorID)        |
 | ReminderPreference | Varchar(255)  | Preferred method for reminders (SMS/Email)       |                                      |
 | UserID             | Integer(10)   | Links to user credentials                        | Foreign Key (UserCredentials.UserID) |
@@ -182,7 +182,7 @@ stability\',\'Knee\',\'Easy\',\'pose-v2.1-knee\');
 | PatientID      | Integer(10)   | Linked patient ID              | Foreign Key (Patient.PatientID)  |
 | DoctorID       | Integer(10)   | Linked doctor ID               | Foreign Key (Doctor.DoctorID)    |
 | ExerciseID     | Integer(10)   | Linked exercise ID             | Foreign Key (Exercise.ExerciseID)|
-| DateTime       | Integer(10)   | Date and time of session       |                                  |
+| DateTime       | DATETIME   | Date and time of session       |                                  |
 | Duration       | Integer(10)   | Duration in minutes            |                                  |
 | AccuracyScore  | Integer(10)   | AI accuracy score for posture  |                                  |
 | FeedbackNotes  | Varchar(255)  | Doctor’s feedback notes        |                                  |
@@ -218,9 +218,9 @@ hold times consistent\',NULL);
 | NotificationID  | Integer(10)   | Unique identifier for notification | Primary Key                |
 | PatientID       | Integer(10)   | Linked patient ID            | Foreign Key (Patient.PatientID) |
 | Message         | Varchar(255)  | Notification content         | Not Null                        |
-| Type            | Varchar(255)  | Notification type (Reminder/Alert) |                                 |
-| Status          | Varchar(255)  | Read/Unread status           |                                 |
-| ScheduledTime   | Integer(10)   | Time notification is scheduled |                                 |
+| Type            | Varchar(255)  | Notification type (Mobile/Email) |                                 |
+| Status          | Varchar(255)  | Sent/Pending status           |                                 |
+| ScheduledTime   |DATETIME   | Time notification is scheduled |                                 |
 
 
 **Seed Data Insertion:**
@@ -252,7 +252,7 @@ today.\',\'Email\',\'Pending\',\'2025-10-26 08:00:00\');
 | ReportID       | Integer(10)   | Unique identifier for report | Primary Key                      |
 | PatientID      | Integer(10)   | Linked patient               | Foreign Key (Patient.PatientID)  |
 | DoctorID       | Integer(10)   | Linked doctor                | Foreign Key (Doctor.DoctorID)    |
-| GeneratedDate  | Integer(10)   | Date report generated        |                                  |
+| GeneratedDate  | DATETIME   | Date report generated        |                                  |
 | SummaryText    | Varchar(255)  | Summary of progress          |                                  |
 | AccuracyTrend  | Varchar(255)  | Trend in exercise accuracy   |                                  |
 | AdherenceScore | Integer(10)   | Score for patient adherence  |                                  |
@@ -288,7 +288,7 @@ week\',\'87,89,91\',92,\'https://app.rehabedge/reports/702\');
 | Field Name       | Data Type     | Description                   | Constraints |
 |------------------|---------------|--------------------------------|--------------|
 | StorageID        | Integer(10)   | Unique identifier for backup   | Primary Key  |
-| BackupDate       | Integer(10)   | Date of system backup          |              |
+| BackupDate       | DATETIME   | Date of system backup          |              |
 | FilePath         | Varchar(255)  | Path where backup is stored    |              |
 | EncryptionStatus | Varchar(255)  | Encryption applied (Yes/No)    |              |
 | BackupType       | Varchar(255)  | Full or Incremental backup     |              |
@@ -325,7 +325,7 @@ Ops\');
 
 Follow the installation steps below if MySQL is not yet installed.
 
-**🧩 MySQL Installation Steps**
+**🧩 MySQL Installation Steps**(Operating System Windows11)
 
 -   Go to the official download page:\
     <https://dev.mysql.com/downloads/installer>
@@ -334,12 +334,17 @@ Follow the installation steps below if MySQL is not yet installed.
 
 -   Download MySQL Installer for Windows.
 
+-   Select version 8.0.44(Currently latest version).
+
+-   Select Operating Systems Microsoft windows.
+
+-   Download(WINDOWS (X86, 32bit), MSI installer).
+
 -   Click "No thanks, just start my download."
 
 2.  **Run the installer and select:**
 
--   Setup type: Developer Default (includes MySQL Server and MySQL
-    Workbench)
+-   Setup type: Developer Default (includes MySQL Server )
 
 -   Click Next → Execute → Next to install dependencies.
 
