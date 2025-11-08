@@ -15,4 +15,4 @@
 - [ Data Management plan iteration 2](https://github.com/Sidduri2025/RehabEdge/wiki/Data-Management-plan-(-Iteration-2))
 - [ Seed Data ](https://github.com/Sidduri2025/RehabEdge/wiki/Seed-Data)
 - [ Problem Statement draft 2](https://github.com/Sidduri2025/RehabEdge/wiki/Problem-Statement-(Draft-2))
-- [ list of Proposed Prototypes ‐ (iteration‐ 2)]()
+- [ list of Proposed Prototypes ‐ (iteration‐ 2)](https://github.com/Sidduri2025/RehabEdge/wiki/list-of-Proposed-Prototypes-%E2%80%90-(iteration%E2%80%90-2))
