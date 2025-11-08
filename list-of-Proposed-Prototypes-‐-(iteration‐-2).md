@@ -1,4 +1,3 @@
-# Proposed List of Prototypes – Iteration 2 
 
 ## Project Title: RehabEdge – Remote Physical Therapy with Edge AI (Group – 04)
 
