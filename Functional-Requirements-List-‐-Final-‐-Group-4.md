@@ -14,11 +14,11 @@
 
 7.The system SHALL send daily reminders to patients for scheduled therapy exercises.
 
-8. The system SHALL capture exercise sessions using the device camera and analyze patient posture using Edge AI posture-detection models.
+8.The system SHALL capture exercise sessions using the device camera and analyze patient posture using Edge AI posture-detection models.
 
 9.The system SHALL store exercise history for each patient (based on session date, duration, posture scores, number of exercises completed and weekly progress trends).
 
-10. The system SHALL provide doctors with a dashboard displaying weekly progress and adherence.
+10.The system SHALL provide doctors with a dashboard displaying weekly progress and adherence.
 
 11.The system SHALL provide posture accuracy scores derived from AI posture-detection results.
 
