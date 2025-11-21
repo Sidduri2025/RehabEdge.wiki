@@ -1,6 +1,7 @@
 1. Project Information :
 
-Project Charter
+Project Charter:
+WIKI LINK : 
 
 About the Developers
 
