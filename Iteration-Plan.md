@@ -36,7 +36,7 @@
 | Student | Task | Verification |
 |-------|------|--------------|
 | **Jhansi Akshara** | Integrated registration and login flow with authentication middleware | Demonstrated successful registration followed by login |
-| **Pranetha** | Integrated forgot password flow with OTP verification | Demonstrated OTP generation and validation during password recovery |
+| **Praneetha** | Integrated forgot password flow with OTP verification | Demonstrated OTP generation and validation during password recovery |
 | **Vaishnavi** | Integrated reset password functionality after OTP verification | Demonstrated successful password reset and login with new password |
 | **Chaithanya** | Performed security checks and end-to-end testing | Demonstrated full user journey working without errors |
 
