@@ -7,7 +7,7 @@
 - The authentication middleware was implemented, but it was not connected to all protected backend routes.
 - Some duplicate and demo controller folders were removed, but final cleanup was still pending.
 - The forgot password, OTP verification, and reset password features were implemented separately, but they were not fully connected with the login flow.
-- Final testing of the complete user journey—register → login → forgot password → OTP verification → reset password—was still pending.
+- Final testing of the complete user journey register → login → forgot password → OTP verification → reset password—was still pending.
 
 ---
 
@@ -27,7 +27,7 @@
 - The forgot password flow was integrated with OTP verification and reset password functionality.
 - Authentication middleware was applied to all protected backend routes.
 - Duplicate and demo controller folders were completely removed and verified.
-- End-to-end testing of the full flow—register → login → forgot password → OTP → reset password—was completed.
+- End-to-end testing of the full flow register → login → forgot password → OTP → reset password—was completed.
 
 ---
 
