@@ -20,4 +20,4 @@
 - [ Problem Statement draft 2](https://github.com/Sidduri2025/RehabEdge/wiki/Problem-Statement-(Draft-2))
 - [ list of Proposed Prototypes ‐ (iteration‐ 2)](https://github.com/Sidduri2025/RehabEdge/wiki/list-of-Proposed-Prototypes-%E2%80%90-(iteration%E2%80%90-2))
 - [Software Requirements Specification – Group 4](https://github.com/Sidduri2025/RehabEdge/wiki/Software-Requirements-Specification-%E2%80%93-Group-4)
-- [Iteration plan]( )  
+- [Iteration plan](https://github.com/Sidduri2025/RehabEdge/wiki/Iteration-Plan)  
