@@ -1,4 +1,4 @@
-# RehabEdge – Iteration Plan (Next Iteration)
+# Iteration Plan
 
 **Project Name:** RehabEdge – Remote Physical Therapy with Edge AI  
 ---
