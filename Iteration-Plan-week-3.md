@@ -30,7 +30,7 @@ The focus of this iteration was to design and implement the Doctor Dashboard. Th
 
 | Student Name | Task Assigned | Verification Method |
 |-------------|---------------|---------------------|
-| Akshara | Develop backend APIs to support Doctor Dashboard features such as patient and appointment data | API endpoints returned correct data when tested using Postman |
+| Akshara | Develop backend APIs to support Doctor Dashboard features such as patient and appointment data; handle database queries efficiently for fetching and updating patient and appointment information | API endpoints returned correct data when tested using Postman; database queries returned expected results and updates were correctly reflected |
 | Pranetha | Design and implement the Doctor Dashboard user interface and page routing | Doctor Dashboard page loaded correctly with proper layout and navigation |
 | Sidduri | Connect the Doctor Dashboard user interface with backend APIs | Dashboard displayed correct patient and appointment data from the backend |
 | Chaithanya | Design and implement the login interface, connect it with backend authentication APIs, and ensure page routing works correctly after login | Login page authenticated users successfully, backend APIs were called correctly, and users were redirected to the appropriate dashboard |
