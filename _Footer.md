@@ -25,3 +25,4 @@
 - [Client Meeting -1 (GDP -2)](https://github.com/Sidduri2025/RehabEdge/wiki/Client-Meeting-I(GDP-2))
 - [Iterationplan week 4](https://github.com/Sidduri2025/RehabEdge/wiki/Iteration-Plan-week-4) 
 - [Iteration Plan week 5](https://github.com/Sidduri2025/RehabEdge/wiki/Iteration-Plan-week-5)
+- [Client meeting 2(GDP- 2)](https://github.com/Sidduri2025/RehabEdge/wiki/Client-Meeting-II(GDP-2))
