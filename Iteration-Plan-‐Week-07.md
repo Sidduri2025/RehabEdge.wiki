@@ -1,3 +1,4 @@
+# Project: RehabEdge – Remote Physical Therapy with Edge AI
 **1. What tasks from the previous iteration plan did not get completed?**
 The following tasks from Week 6 were partially completed and require continuation:
 •	Therapy module activity logic (only static layouts completed in Week 6)
