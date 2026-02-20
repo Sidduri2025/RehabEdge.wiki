@@ -1,6 +1,6 @@
 # Client Meeting Minutes – RehabEdge Project (Group 4)
 
-##Who was present:
+## Who was present:
 
 **Client:** Professor Mark Chai  
 **Date:** Wednesday, 04/02/2026  
