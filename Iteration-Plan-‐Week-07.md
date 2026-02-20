@@ -2,9 +2,6 @@
 <body>
 <!--StartFragment--><h1 data-start="116" data-end="145"><strong data-start="118" data-end="145">Iteration Plan – Week 7</strong></h1>
 <p data-start="147" data-end="335"><strong data-start="147" data-end="159">Project:</strong> RehabEdge – Remote Physical Therapy with Edge AI<br data-start="208" data-end="211">
-<strong data-start="211" data-end="230">Main Wiki Page:</strong> <a data-start="231" data-end="276" rel="noopener" target="_new" class="decorated-link" href="https://github.com/Sidduri2025/RehabEdge/wiki">https://github.com/Sidduri2025/RehabEdge/wiki<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><use href="/cdn/assets/sprites-core-gvfid0kn.svg#304883" fill="currentColor"></use></svg></span></a><br data-start="276" data-end="279">
-<strong data-start="279" data-end="303">Iteration Plan Link:</strong> <em data-start="304" data-end="333">(Add link here if required)</em></p>
-<hr data-start="337" data-end="340">
 <h2 data-start="342" data-end="418"><strong data-start="345" data-end="418">1. What tasks from the previous iteration plan did not get completed?</strong></h2>
 <p data-start="420" data-end="502">The following tasks from Week 6 were partially completed and require continuation:</p>
 <ul data-start="504" data-end="799">
