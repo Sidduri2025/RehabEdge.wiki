@@ -1,4 +1,4 @@
-1. What tasks from the previous iteration plan did not get completed?
+**1. What tasks from the previous iteration plan did not get completed?**
 The following tasks from Week 6 were partially completed and require continuation:
 •	Therapy module activity logic (only static layouts completed in Week 6)
 •	Backend session logging integration
@@ -6,7 +6,7 @@ The following tasks from Week 6 were partially completed and require continuatio
 •	Reminders backend refinements (advanced scheduling logic)
 •	Appointments filtering enhancements (upcoming/past separation)
 
-2. Why did they not get completed?
+**2. Why did they not get completed?**
 Week 6 focused primarily on:
 •	UI structure implementation
 •	Layout stabilization
@@ -17,14 +17,14 @@ More advanced tasks such as:
 •	Session logging + aggregation
 •	Doctor analytics dashboard
 required deeper backend integration and extended development time. These were intentionally scoped for Week 7
-3. Which tasks from the previous iteration plan will you move to this current plan?
+**3. Which tasks from the previous iteration plan will you move to this current plan?**
 The following tasks are being carried forward into Week 7:
 •	Converting Therapy module from static screens to fully functional workflow
 •	Implementing session log API integration
 •	Aggregated weekly progress computation
 •	Doctor session history view with filtering
 
-4. Tasks Planned for the Current Iteration (Week 7)
+**4. Tasks Planned for the Current Iteration (Week 7)**
 Focus Areas (Aligned to SRS)
 •	Camera Capture
 •	Exercise History Logging
