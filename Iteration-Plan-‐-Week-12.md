@@ -1,7 +1,6 @@
 # Iteration Plan – Week 12  
 **Project:** RehabEdge – Remote Physical Therapy with Edge AI  
-**Main Wiki Page:** https://github.com/Sidduri2025/RehabEdge/wiki  
-**Iteration Plan Link:** (Add Week 12 wiki link here)
+
 
 ---
 
