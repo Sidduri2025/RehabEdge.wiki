@@ -1,11 +1,4 @@
-# Project Name: RehabEdge – Remote Physical Therapy with Edge AI
-
-## GitHub Link
-https://github.com/Sidduri2025/RehabEdge/wiki
-
-## wiki page link:
-
----
+# Project Name: RehabEdge – Remote Physical Therapy with Edge AI(Group -4)
 
 # OVERVIEW:
 
