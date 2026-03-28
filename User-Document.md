@@ -180,7 +180,7 @@ Therapy → Start exercises
 
 Profile → View/edit details 
 
-<img width="316" height="710" alt="image" src="https://github.com/user-attachments/assets/d263c575-a09f-4be6-a8c3-26fe5e6548ea" />
+<img width="246" height="534" alt="image" src="https://github.com/user-attachments/assets/bbb8a4a8-3d61-4793-810e-186ca8218250" />
 
 ---
 
