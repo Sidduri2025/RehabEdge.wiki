@@ -192,8 +192,7 @@ You will see the list of exercises given by your doctor
 
 All your exercises will be shown here.
 
-<img width="316" height="710" alt="image" src="https://github.com/user-attachments/assets/3fc5969e-ddd4-4ccb-8922-4c3613141ac8" />
-
+<img width="300" height="543" alt="image" src="https://github.com/user-attachments/assets/3b39a667-b0a6-4a49-b579-16403257ba5e" />
 ---
 
 ## Start Therapy Session
@@ -232,8 +231,7 @@ Click “Save”
 
 Your information will be updated.
 
-<img width="316" height="710" alt="image" src="https://github.com/user-attachments/assets/20337199-6de6-485b-ad3d-5e03da26d713" />
-
+<img width="259" height="560" alt="image" src="https://github.com/user-attachments/assets/84a5bcfa-bb24-4f75-b087-d63918de50da" />
 
 ---
 
@@ -315,14 +313,13 @@ Click on “Create Account”
 
 Your account will be created successfully
 
-<img width="316" height="710" alt="image" src="https://github.com/user-attachments/assets/a2c9e3dc-b602-4566-80f3-1ecc7c802379" />
-
+<img width="844" height="549" alt="image" src="https://github.com/user-attachments/assets/d03c9032-d0bf-4c63-a951-a000ad008eff" />
 
 ---
 
 ## Doctor Sign In (Login)
 
-<img width="316" height="710" alt="image" src="https://github.com/user-attachments/assets/b61fbd4a-c27f-425c-b8fd-f1f2eed65ee0" />
+<img width="846" height="550" alt="image" src="https://github.com/user-attachments/assets/dcc76542-af0d-41cf-9035-4f9009574c52" />
 
 Enter your email and password 
 
@@ -338,7 +335,7 @@ Use “Forgot Password” if needed
 
 ## Dashboard Page 
 
-<img width="316" height="710" alt="image" src="https://github.com/user-attachments/assets/e329bb3f-463c-4312-9523-7c3224ce079d" />
+<img width="975" height="634" alt="image" src="https://github.com/user-attachments/assets/7e758fb8-7f03-4ca4-bbcf-03e3fbf0a34d" />
 
 
 After login, you will first see the Dashboard page. 
@@ -361,7 +358,7 @@ This page gives you a quick overview of everything in one place.
 
 ## Patients Page
 
-<img width="316" height="710" alt="image" src="https://github.com/user-attachments/assets/7d4a1d5d-d4d3-4ac5-bedb-a1cb33f7ffa3" />
+<img width="963" height="626" alt="image" src="https://github.com/user-attachments/assets/d1a13057-4afe-4ef4-a877-6c07132f2c32" />
 
 Open the Patients page from the menu 
 
@@ -381,9 +378,9 @@ Save the therapy plan or update changes
 
 ## Appointments Page
 
-<img width="316" height="710" alt="image" src="https://github.com/user-attachments/assets/e3262f5e-ddbf-4d47-89e1-d96e3240da8d" />
+<img width="975" height="634" alt="image" src="https://github.com/user-attachments/assets/896bb4ec-d829-4430-a924-a4603c51651f" />
 
-<img width="316" height="710" alt="image" src="https://github.com/user-attachments/assets/db02f502-6a17-4398-9509-e38131efefd8" />
+<img width="975" height="634" alt="image" src="https://github.com/user-attachments/assets/fb493eb6-3e36-4061-907e-f9a8df24e51f" />
 
 
 
@@ -417,7 +414,7 @@ Assign/Modify Therapy to update the therapy plan
 
 ## Profile Page
 
-<img width="787" height="512" alt="image" src="https://github.com/user-attachments/assets/416850e6-b476-49d0-bafe-f6fbe160ed3c" />
+<img width="787" height="512" alt="image" src="https://github.com/user-attachments/assets/2995615e-34de-4ad7-b61d-7101e942faaf" />
 
 Click on Profile from the left menu. 
 
