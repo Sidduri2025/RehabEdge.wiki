@@ -1,93 +1,233 @@
-# Introduction
-RehabEdge is a remote physical therapy application designed to help patients perform exercises from home. The system uses camera-based posture detection to guide patients and ensure correct movements during therapy sessions. It also provides a dashboard for doctors to monitor patient progress and performance. The application aims to improve accessibility and effectiveness of physical therapy services. This test plan outlines how the system will be tested to ensure all functionalities work correctly and reliably.
+# 🧪 Test Plan
 
-# Purpose of the Document
-This document defines the testing strategy for the RehabEdge application. It describes how the system’s functional requirements will be validated to ensure that all features work correctly and meet user expectations. The purpose of this test plan is to provide a clear understanding of the testing scope, methods, tools, and deliverables.  
+## Project Details
+- **Project Title:** RehabEdge – Remote Physical Therapy System  
+- **Group:** #4  
+- **Date:** March 2026  
+- **Team Members:** Jhansi Akshara, Vaishnavi, Praneetha, Chaithanya  
 
-It also helps in identifying defects early, improving system reliability, and ensuring smooth interaction between different components such as the user interface, backend services, and camera-based posture detection. Additionally, this document serves as a reference for the development and testing team to follow a structured and consistent approach throughout the testing process.
+🔗 **GitHub Wiki Link:**  
+https://github.com/Sidduri2025/RehabEdge/wiki/Test-Plan  
+:contentReference[oaicite:0]{index=0}  
 
-# Summary of the Goals of the Test Plan
+---
+
+## 📌 Introduction
+RehabEdge is a remote physical therapy application designed to help patients perform exercises from home. The system uses camera-based posture detection to guide patients and ensure correct movements during therapy sessions.
+
+It also provides a dashboard for doctors to monitor patient progress and performance. The application aims to improve accessibility and effectiveness of physical therapy services.
+
+---
+
+## 🎯 Purpose of the Document
+This document defines the testing strategy for the RehabEdge application.
+
+### Objectives:
+- Validate functional requirements  
+- Ensure system reliability  
+- Identify defects early  
+- Maintain structured testing process  
+
+---
+
+## ✅ Goals of the Test Plan
 - Validate patient account creation, login, and profile management  
 - Ensure therapy sessions and exercise tracking work correctly  
 - Verify camera-based posture detection functionality  
 - Ensure doctor dashboard displays correct patient data  
 - Validate system behavior for valid and invalid inputs  
 
-# Constraints
-- Limited time for testing due to academic deadlines  
+---
+
+## ⚠️ Constraints
+- Limited time due to academic deadlines  
 - AI posture detection accuracy cannot be fully validated  
-- Testing depends on device camera availability  
-- No real patient data is available (only test data used)  
-- Requires internet connection for some features  
+- Depends on device camera availability  
+- No real patient data (only test data used)  
+- Internet required for some features  
 
-# References
+---
+
+## 📚 References
 - Functional Requirements Document (RehabEdge)  
-- Wiki Link: https://github.com/Sidduri2025/RehabEdge/wiki/Functional-Requirements-List-%E2%80%90-Final-%E2%80%90-Group-4  
+- https://github.com/Sidduri2025/RehabEdge/wiki/Functional-Requirements-List  
 
-# Features to be Tested
+---
+
+## 🧩 Features to be Tested
 
 | Feature | Description | Requirements |
 |--------|------------|-------------|
-| User Authentication | Patient and doctor signup, login, and authentication | FR1, FR5, FR6 |
-| User Account Management | Update profile details, change password, and delete account | FR2, FR3, FR4 |
-| Notification System | Sending reminders, alerts, and appointment notifications | FR7, FR12, FR18 |
-| Therapy Session Management | Doctors assign therapy exercises to patients and manage therapy sessions | FR8 |
-| Exercise Data Management | Storing exercise history and session details | FR9 |
-| Doctor Dashboard | Viewing patient progress and historical data | FR10, FR16 |
-| Reporting System | Generating visual reports and weekly summaries | FR14, FR15 |
-| Exercise Plan Management | Doctors set personalized exercise plans for patients | FR17 |
-| Security Management | Ensuring password protection and secure storage | FR13 |
+| User Authentication | Signup, login | FR1, FR5, FR6 |
+| Account Management | Profile update, password change | FR2, FR3, FR4 |
+| Notification System | Alerts and reminders | FR7, FR12, FR18 |
+| Therapy Management | Assign exercises | FR8 |
+| Exercise Data | Store history | FR9 |
+| Doctor Dashboard | View progress | FR10, FR16 |
+| Reports | Generate summaries | FR14, FR15 |
+| Exercise Plan | Personalized plans | FR17 |
+| Security | Password protection | FR13 |
 
-# Features NOT to be Tested
+---
 
-| Feature | Description | Reason |
-|--------|------------|--------|
-| AI Posture Detection Accuracy (FR11) | Accuracy of body posture detection using camera | Depends on AI and real-world conditions; only manual visual check will be done |
-| Camera-Based Exercise Monitoring (FR8) | Capturing exercise sessions using device camera | Camera behavior and posture capture are tested manually and cannot be fully validated |
-| Real-Time Accuracy of Exercise Feedback | Precision of feedback during exercises | Depends on camera quality, lighting, and user movement |
-| System Compatibility (FR19, FR20) | Application support on different Android devices and browsers | Tested only through manual testing on limited devices and browsers; full compatibility cannot be ensured |
-| Performance Testing | System behavior under heavy load | Limited time and resources; no load testing tools available |
+## 🚫 Features NOT to be Tested
 
-# Approach
+| Feature | Reason |
+|--------|--------|
+| AI Accuracy | Depends on real-world conditions |
+| Camera Monitoring | Only manual testing |
+| Real-time Feedback | Depends on environment |
+| Compatibility | Limited devices tested |
+| Performance | No load testing tools |
 
-## Tools
+---
 
-### API Testing (Postman)
-- Used to test backend APIs by sending HTTP requests (GET, POST, PUT, DELETE)  
-- Helps in validating request/response data and checking API functionality  
+## ⚙️ Testing Approach
 
-### Web Testing (Chrome / Edge Browser)
-- Used to test application UI, navigation, and user interactions  
-- Helps in verifying overall system behavior  
+### 🛠️ Tools
+- Postman → API Testing  
+- Chrome / Edge → Web Testing  
+- Mobile Camera → Camera Testing  
+- Manual Testing → UI & workflow  
 
-### Mobile Testing (Device Camera)
-- Used to test camera-based features such as posture detection  
-- Helps in manually verifying camera functionality during therapy sessions  
+---
 
-### Manual Testing
-- Used to test application features like login, signup, and therapy flow  
-- Helps in validating real-time user interactions and system behavior  
+### 🧪 Methods
+- API Testing → Validate backend  
+- Manual Testing → Validate UI & features  
 
-## Methods
-- **API Testing**  
-  Backend APIs are tested using Postman to verify functionality and data handling  
+---
 
-- **Manual Testing**  
-  System features are tested manually to ensure correct behavior, especially for UI and camera-based features  
+## 📦 Test Deliverables
 
-# Test Deliverables
+### ✔️ Test Cases
+- General cases → Normal functionality  
+- Error cases → Invalid inputs  
+- Edge cases → Boundary conditions  
 
-For each functional requirement, the following will be created:
+---
 
-## Test Cases
-- **General cases:** Typical use cases such as signup, login, therapy assignment, and data viewing  
-- **Error cases:** Handling invalid inputs such as incorrect credentials, missing fields, or wrong data  
-- **Edge cases:** Boundary conditions such as empty inputs, large values, or repeated actions  
+### 🔍 Testing Types
+- Manual Testing  
+- API Testing  
+- Browser Testing  
+- Mobile Testing  
 
-## How It Will Be Tested
-- API testing using Postman to verify backend functionality and responses  
-- Manual testing to validate user interactions, system behavior, and camera-based features  
+---
 
-## Pass/Fail Criteria
-- A test passes if the system returns the expected result for valid inputs  
-- A test fails if the system produces incorrect results or does not handle errors properly  
+### 🟢 Pass / 🔴 Fail Criteria
+- Pass → Expected output  
+- Fail → Incorrect behavior or crash  
+
+---
+
+# 🧑‍⚕️ Patient Workflow
+
+## 🔐 Authentication
+
+| TC_ID | Description | Expected Result | Status |
+|------|------------|----------------|--------|
+| TC_01 | Signup | Account created | Done |
+| TC_02 | Login | Dashboard shown | Done |
+| TC_03 | Invalid Login | Error shown | Done |
+| TC_04 | Logout | Redirected | Done |
+
+---
+
+## 👤 Profile Management
+
+| TC_ID | Description | Expected Result | Status |
+|------|------------|----------------|--------|
+| TC_05 | Update Profile | Updated | Done |
+| TC_06 | Change Password | Updated | Done |
+| TC_07 | Delete Account | Deleted | Done |
+
+---
+
+## 🏃 Therapy
+
+| TC_ID | Description | Expected Result | Status |
+|------|------------|----------------|--------|
+| TC_08 | View Therapy | Exercises shown | Done |
+| TC_09 | Perform Session | Recorded | Done |
+| TC_10 | Camera | Works | Done |
+
+---
+
+## 🔔 Notifications
+
+| TC_ID | Description | Expected Result | Status |
+|------|------------|----------------|--------|
+| TC_12 | Reminder | Received | Not Done |
+| TC_13 | Missed Alert | Doctor notified | Not Done |
+
+---
+
+# 👨‍⚕️ Doctor Workflow
+
+## 🔐 Authentication
+
+| TC_ID | Description | Expected Result | Status |
+|------|------------|----------------|--------|
+| TC_15 | Signup | Created | Done |
+| TC_16 | Login | Dashboard | Done |
+
+---
+
+## 📊 Dashboard
+
+| TC_ID | Description | Expected Result | Status |
+|------|------------|----------------|--------|
+| TC_17 | View Progress | Displayed | Not Done |
+| TC_18 | History | Shown | Done |
+
+---
+
+## 📝 Exercise Plan
+
+| TC_ID | Description | Expected Result | Status |
+|------|------------|----------------|--------|
+| TC_19 | Assign Plan | Saved | Done |
+| TC_20 | Update Plan | Updated | Done |
+
+---
+
+## 📈 Reports
+
+| TC_ID | Description | Expected Result | Status |
+|------|------------|----------------|--------|
+| TC_21 | Generate | Report shown | Not Done |
+| TC_22 | Weekly | Summary shown | Not Done |
+
+---
+
+## 💻 Compatibility
+
+| TC_ID | Description | Expected Result | Status |
+|------|------------|----------------|--------|
+| TC_23 | Android | Works | Done |
+| TC_24 | Browser | Loads | Done |
+
+---
+
+# ✅ Pass/Fail Criteria
+
+## Functional Testing
+- ✔ Pass → Correct result  
+- ❌ Fail → Incorrect result  
+
+## API Testing
+- ✔ Pass → Valid response  
+- ❌ Fail → Error/invalid  
+
+## Manual Testing
+- ✔ Pass → UI & camera work  
+- ❌ Fail → Issues  
+
+## Notification Testing
+- ✔ Pass → Delivered  
+- ❌ Fail → Missing/delayed  
+
+## Compatibility Testing
+- ✔ Pass → Works on devices  
+- ❌ Fail → Issues on devices  
