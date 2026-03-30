@@ -1,16 +1,3 @@
-# 🧪 Test Plan
-
-## Project Details
-- **Project Title:** RehabEdge – Remote Physical Therapy System  
-- **Group:** #4  
-- **Date:** March 2026  
-- **Team Members:** Jhansi Akshara, Vaishnavi, Praneetha, Chaithanya  
-
-🔗 **GitHub Wiki Link:**  
-https://github.com/Sidduri2025/RehabEdge/wiki/Test-Plan  
-:contentReference[oaicite:0]{index=0}  
-
----
 
 ## 📌 Introduction
 RehabEdge is a remote physical therapy application designed to help patients perform exercises from home. The system uses camera-based posture detection to guide patients and ensure correct movements during therapy sessions.
