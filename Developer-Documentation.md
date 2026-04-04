@@ -87,7 +87,9 @@ Replace google-services.json with your Firebase configuration file
 Update backend API URL in: ApiClient.kt
 Ensure MediaPipe model files are present in the assets folder
 Run the application on an emulator or physical device
+
 ---
+
 4. Running the Code for Testing
 Backend API Testing (Postman)
 Start backend server:
