@@ -16,7 +16,7 @@
 4. Apply Prisma migrations using:
    ```bash
    npx prisma migrate deploy
-5.Start backend server
-6.Update Android API base URL and Firebase config
-7.Build release APK/AAB
-8.Sign the app and upload to Play Store
+ 5.Start backend server
+ 6.Update Android API base URL and Firebase config
+ 7.Build release APK/AAB
+ 8.Sign the app and upload to Play Store
