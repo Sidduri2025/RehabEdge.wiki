@@ -87,6 +87,7 @@ Replace google-services.json with your Firebase configuration file
 Update backend API URL in: ApiClient.kt
 Ensure MediaPipe model files are present in the assets folder
 Run the application on an emulator or physical device
+---
 4. Running the Code for Testing
 Backend API Testing (Postman)
 Start backend server:
@@ -118,6 +119,7 @@ Verify:
 Posture detection works (MediaPipe)
 API calls are successful
 Notifications work (if Firebase configured)
+---
 5. Configuring Your Own Services
 
 Developers should configure their own services as follows:
@@ -133,12 +135,14 @@ Firebase
 Create a Firebase project
 Download google-services.json
 Replace the existing file in Android project
+---
 6. Deployment Requirements
 Node.js hosting environment (e.g., Render, AWS, etc.)
 MySQL database (cloud or local)
 Firebase project (for notifications)
 Configured environment variables
 Public domain or API URL
+---
 7. Production Deployment Steps
 Backend Deployment
 Set up production MySQL database
@@ -157,6 +161,7 @@ Build → Generate Signed Bundle / APK
 Create signing keystore
 Generate APK or AAB file
 Upload to Google Play Store
+---
 8. Conclusion
 
 This documentation provides complete instructions for setting up, testing, and deploying the RehabEdge system. A developer with no prior environment setup can follow these steps to install, configure, and run the project successfully using their own services.
