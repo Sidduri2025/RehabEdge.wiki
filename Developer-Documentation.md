@@ -57,3 +57,5 @@ Install the following software:
 git clone <YOUR_REPO_LINK>
 cd rehabedge
 
+2. Install Backend Dependencies
+
