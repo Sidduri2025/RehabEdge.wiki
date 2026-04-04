@@ -1,30 +1,40 @@
-1. Tools and Services Used
-Backend
-Node.js with Express (API and server)
-MySQL Database
-Prisma ORM (database management)
-JWT (authentication)
-bcrypt (password hashing)
-Nodemailer (email services)
-node-cron (scheduled reminders)
-Frontend (Web)
-HTML, CSS, JavaScript
-Mobile Application
-Android (Kotlin)
-CameraX (camera integration)
-MediaPipe (posture detection)
-Retrofit & OkHttp (API communication)
-Room Database & SharedPreferences (local storage)
-Notifications
-Firebase Cloud Messaging (FCM)
-2. Project Structure
+## 1. Tools and Services Used
+
+### Backend
+- Node.js with Express (API and server)
+- MySQL Database
+- Prisma ORM (database management)
+- JWT (authentication)
+- bcrypt (password hashing)
+- Nodemailer (email services)
+- node-cron (scheduled reminders)
+
+### Frontend (Web)
+- HTML, CSS, JavaScript
+
+### Mobile Application
+- Android (Kotlin)
+- CameraX (camera integration)
+- MediaPipe (posture detection)
+- Retrofit & OkHttp (API communication)
+- Room Database & SharedPreferences (local storage)
+
+### Notifications
+- Firebase Cloud Messaging (FCM)
+
+---
+
+## 2. Project Structure
+
+```bash
 rehabedge/
 │
-├── backend/        # Node.js + Express API
-├── android/        # Android application (Kotlin)
-├── prisma/         # Database schema and migrations
-├── assets/         # MediaPipe models and resources
-└── .env.example    # Environment variables template
+├── backend/        → Node.js + Express API
+├── android/        → Android application (Kotlin)
+├── prisma/         → Database schema and migrations
+├── assets/         → MediaPipe models and resources
+└── .env.example    → Environment variables template
+
 3. Development Environment Setup
 Prerequisites
 
@@ -34,7 +44,7 @@ Git
 Node.js (LTS version)
 MySQL Server
 Android Studio
-Google Chrome (for API testing)
+Google Chrome (for testing APIs if needed)
 Step-by-Step Setup
 1. Clone the Repository
 git clone <YOUR_REPO_LINK>
@@ -43,13 +53,14 @@ cd rehabedge
 cd backend
 npm install
 3. Configure Environment Variables
+
 Copy .env.example and rename it to .env
 
 Update the following values:
 
-DATABASE_URL → Your MySQL connection string
-JWT_SECRET → Any secure random string
-EMAIL_USER and EMAIL_PASS → Email credentials
+DATABASE_URL (your MySQL connection string)
+JWT_SECRET (any secure random string)
+EMAIL_USER and EMAIL_PASS (for email services)
 4. Set Up Database
 Create a MySQL database named:
 rehabedge
@@ -60,7 +71,7 @@ npx prisma db seed
 5. Start Backend Server
 npm run dev
 Backend will run on:
-👉 http://localhost:5000/
+http://localhost:5000
 Android Setup
 Open the android folder in Android Studio
 Allow Gradle to sync
@@ -77,16 +88,16 @@ Open Postman
 Test health endpoint:
 GET http://localhost:5000/api/health
 
-Expected Response:
+Expected response:
 
 { "status": "OK" }
-Test Authentication APIs
+4. Test Authentication APIs:
 POST /auth/register
 POST /auth/login
-Test Other APIs
+5. Test other APIs:
 Patient dashboard APIs
 Reminder APIs
-Verify
+6. Verify:
 Responses are correct
 Data is stored in MySQL database
 Android App Testing
@@ -94,7 +105,7 @@ Launch app from Android Studio
 Register and login
 Start therapy session
 Test posture detection using camera
-Verify
+5. Verify:
 Posture detection works (MediaPipe)
 API calls are successful
 Notifications work (if Firebase configured)
@@ -114,7 +125,7 @@ Create a Firebase project
 Download google-services.json
 Replace the existing file in Android project
 6. Deployment Requirements
-Node.js hosting environment (e.g., Render, AWS)
+Node.js hosting environment (e.g., Render, AWS, etc.)
 MySQL database (cloud or local)
 Firebase project (for notifications)
 Configured environment variables
@@ -133,7 +144,7 @@ Android Deployment
 Update API base URL to production server
 Configure Firebase project
 Build release version:
-Android Studio → Build → Generate Signed Bundle / APK
+Build → Generate Signed Bundle / APK
 Create signing keystore
 Generate APK or AAB file
 Upload to Google Play Store
