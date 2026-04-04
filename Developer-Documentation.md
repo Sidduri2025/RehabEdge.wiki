@@ -43,6 +43,7 @@ rehabedge/
 ├── assets/         → MediaPipe models and resources
 └── .env.example    → Environment variables template
 
+
 ##3. Development Environment Setup
 Prerequisites
 
