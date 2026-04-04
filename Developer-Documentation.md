@@ -26,33 +26,38 @@
 
 ## 2. Project Structure
 
-```bash
+
 rehabedge/
 │
-├── backend/        → Node.js + Express API
-├── android/        → Android application (Kotlin)
-├── prisma/         → Database schema and migrations
-├── assets/         → MediaPipe models and resources
-└── .env.example    → Environment variables template
+├── backend/ → Node.js + Express API
+├── android/ → Android application (Kotlin)
+├── prisma/ → Database schema and migrations
+├── assets/ → MediaPipe models and resources
+└── .env.example → Environment variables template
 
-3. Development Environment Setup
-Prerequisites
 
+---
+
+## 3. Development Environment Setup
+
+### Prerequisites
 Install the following software:
+- Git
+- Node.js (LTS version)
+- MySQL Server
+- Android Studio
+- Google Chrome (for testing APIs if needed)
 
-Git
-Node.js (LTS version)
-MySQL Server
-Android Studio
-Google Chrome (for testing APIs if needed)
-Step-by-Step Setup
-1. Clone the Repository
+### Step-by-Step Setup
+
+#### Clone the Repository
+```bash
 git clone <YOUR_REPO_LINK>
 cd rehabedge
-2. Install Backend Dependencies
+Install Backend Dependencies
 cd backend
 npm install
-3. Configure Environment Variables
+Configure Environment Variables
 
 Copy .env.example and rename it to .env
 
@@ -61,16 +66,24 @@ Update the following values:
 DATABASE_URL (your MySQL connection string)
 JWT_SECRET (any secure random string)
 EMAIL_USER and EMAIL_PASS (for email services)
-4. Set Up Database
+Set Up Database
+
 Create a MySQL database named:
+
 rehabedge
+
 Run Prisma migrations:
+
 npx prisma migrate dev
+
 (Optional) Seed the database:
+
 npx prisma db seed
-5. Start Backend Server
+Start Backend Server
 npm run dev
+
 Backend will run on:
+
 http://localhost:5000
 Android Setup
 Open the android folder in Android Studio
@@ -82,22 +95,33 @@ Ensure MediaPipe model files are present in the assets folder
 Run the application on an emulator or physical device
 4. Running the Code for Testing
 Backend API Testing (Postman)
+
 Start backend server:
+
 npm run dev
+
 Open Postman
+
 Test health endpoint:
+
 GET http://localhost:5000/api/health
 
 Expected response:
 
 { "status": "OK" }
-4. Test Authentication APIs:
+
+Test Authentication APIs:
+
 POST /auth/register
 POST /auth/login
-5. Test other APIs:
+
+Test other APIs:
+
 Patient dashboard APIs
 Reminder APIs
-6. Verify:
+
+Verify:
+
 Responses are correct
 Data is stored in MySQL database
 Android App Testing
@@ -105,7 +129,9 @@ Launch app from Android Studio
 Register and login
 Start therapy session
 Test posture detection using camera
-5. Verify:
+
+Verify:
+
 Posture detection works (MediaPipe)
 API calls are successful
 Notifications work (if Firebase configured)
@@ -134,17 +160,28 @@ Public domain or API URL
 Backend Deployment
 Set up production MySQL database
 Update .env with production values
+
 Install dependencies:
+
 npm install
+
 Run migrations:
+
 npx prisma migrate deploy
+
 Start server:
+
 npm start
 Android Deployment
 Update API base URL to production server
 Configure Firebase project
+
 Build release version:
+
 Build → Generate Signed Bundle / APK
+
+Steps:
+
 Create signing keystore
 Generate APK or AAB file
 Upload to Google Play Store
