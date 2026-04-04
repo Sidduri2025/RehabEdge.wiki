@@ -1,6 +1,6 @@
 
 
-1. Tools and Services Used
+##1. Tools and Services Used
 Backend
 •	Node.js with Express (API and server)
 •	MySQL Database
@@ -22,7 +22,7 @@ Notifications
 
 
 
-2. Project Structure
+##2. Project Structure
 rehabedge/
 │
 ├── backend/        → Node.js + Express API
@@ -31,7 +31,7 @@ rehabedge/
 ├── assets/         → MediaPipe models and resources
 └── .env.example    → Environment variables template
 
-3. Development Environment Setup
+##3. Development Environment Setup
 Prerequisites
 Install the following software:
 •	Git
@@ -77,7 +77,7 @@ ApiClient.kt
 
 
 
-4. Running the Code for Testing
+##4. Running the Code for Testing
 Backend API Testing (Postman)
 1.	Start backend server:
                npm run dev
@@ -106,7 +106,7 @@ Android App Testing
 •	API calls are successful
 •	Notifications work (if Firebase configured)
 
-5. Configuring Your Own Services
+##5. Configuring Your Own Services
 Developers should configure their own services as follows:
 Database
 •	Create your own MySQL database
@@ -120,14 +120,14 @@ Firebase
 •	Download google-services.json
 •	Replace the existing file in Android project
 
-6. Deployment Requirements
+##6. Deployment Requirements
 •	Node.js hosting environment (e.g., Render, AWS, etc.)
 •	MySQL database (cloud or local)
 •	Firebase project (for notifications)
 •	Configured environment variables
 •	Public domain or API URL
 
-7. Production Deployment Steps
+##7. Production Deployment Steps
 Backend Deployment
 1.	Set up production MySQL database
 2.	Update .env with production values
@@ -138,7 +138,7 @@ Backend Deployment
 5.	Start server:
                    npm start
 
-Android Deployment
+##Android Deployment
 1.	Update API base URL to production server
 2.	Configure Firebase project
 3.	Build release version:
@@ -147,6 +147,6 @@ Build → Generate Signed Bundle / APK
 5.	Generate APK or AAB file
 6.	Upload to Google Play Store
 
-8. Conclusion
+##8. Conclusion
 This documentation provides complete instructions for setting up, testing, and deploying the RehabEdge system. A developer with no prior environment setup can follow these steps to install, configure, and run the project successfully using their own services.
 
