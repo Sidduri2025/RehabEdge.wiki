@@ -1,12 +1,5 @@
 # RehabEdge – Developer Setup, Testing, and Deployment Guide
 
-GitHub & Wiki
-
-- GitHub Repository: https://github.com/Sidduri2025/RehabEdge/wiki
-- Wiki URL: https://github.com/Sidduri2025/RehabEdge/wiki/Developer-Documentation
-
-
-
 ## 1. Tools and Services Used
 
 ### Backend
@@ -44,8 +37,6 @@ rehabedge/
 └── .env.example → Environment variables template
 
 
-
-
 ## 3. Development Environment Setup
 
 ### Prerequisites
@@ -58,7 +49,7 @@ rehabedge/
 ### Step-by-Step Setup
 
 #### Clone the Repository
-```bash
+
 git clone <YOUR_REPO_LINK>
 cd rehabedge
 
