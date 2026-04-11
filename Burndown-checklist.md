@@ -1,20 +1,57 @@
-<html>
-<body>
-<!--StartFragment--><h1 data-section-id="tmaeqj" data-start="164" data-end="188"><span role="text"><strong data-start="166" data-end="188">Burndown Checklist</strong></span></h1>
-<hr data-start="190" data-end="193">
-<h2 data-section-id="1wnlfs8" data-start="195" data-end="243"><span role="text"><strong data-start="198" data-end="243">Completed (Completely tested and working)</strong></span></h2>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Requirement | Test Case Description | Test Type | Test Source
--- | -- | -- | --
-FR1 | The system SHALL allow patients to create accounts with validation, duplicate checks, and password hashing | Unit Testing | TC_01
-FR2 | The system SHALL allow patients to update profile details with validation and authorization checks | Unit Testing | TC_05
-FR3 | The system SHALL allow patients to change passwords securely with validation and hashing | Unit Testing | TC_06
-FR5 | The system SHALL allow doctors to register with valid details and role assignment | UI Testing | TC_15
-FR6 | The system SHALL authenticate users using encrypted credentials and token generation | Unit Testing | TC_02
-FR9 | The system SHALL store exercise history correctly with patient linkage and validation | Unit Testing | TC_09
-FR12 | The system SHALL not store passwords in plain text and ensure secure hashing | Unit Testing | TC_35
-FR16 | The system SHALL allow doctors to create and manage personalized exercise plans | Unit Testing | TC_19
+# Burndown Checklist
 
-</div></div><!--EndFragment-->
-</body>
-</html>
+---
+
+## ✅ Completed (Completely tested and working)
+
+| Requirement | Test Case Description | Test Type | Test Source |
+|-------------|----------------------|-----------|-------------|
+| FR1 | The system SHALL allow patients to create accounts with validation, duplicate checks, and password hashing | Unit Testing | [TC_01](RehabEdge_AllTestCases_All.xlsx) |
+| FR2 | The system SHALL allow patients to update profile details with validation and authorization checks | Unit Testing | [TC_05](RehabEdge_AllTestCases_All.xlsx) |
+| FR3 | The system SHALL allow patients to change passwords securely with validation and hashing | Unit Testing | [TC_06](RehabEdge_AllTestCases_All.xlsx) |
+| FR5 | The system SHALL allow doctors to register with valid details and role assignment | UI Testing | [TC_15](RehabEdge_AllTestCases_All.xlsx) |
+| FR6 | The system SHALL authenticate users using encrypted credentials and token generation | Unit Testing | [TC_02](RehabEdge_AllTestCases_All.xlsx) |
+| FR9 | The system SHALL store exercise history correctly with patient linkage and validation | Unit Testing | [TC_09](RehabEdge_AllTestCases_All.xlsx) |
+| FR12 | The system SHALL not store passwords in plain text and ensure secure hashing | Unit Testing | [TC_35](RehabEdge_AllTestCases_All.xlsx) |
+| FR16 | The system SHALL allow doctors to create and manage personalized exercise plans | Unit Testing | [TC_19](RehabEdge_AllTestCases_All.xlsx) |
+
+---
+
+## 🔧 Completed (Has tests but needs more tests or fixes)
+
+| Requirement | Test Case Description | Test Type | Test Source |
+|-------------|----------------------|-----------|-------------|
+| FR7 | The system SHALL send daily therapy reminders based on schedules and retry failed notifications | Unit Testing | [TC_12](RehabEdge_AllTestCases_All.xlsx) |
+| FR10 | The system SHALL compute weekly progress, adherence, and accuracy metrics for dashboard | Unit Testing | [TC_17](RehabEdge_AllTestCases_All.xlsx) |
+| FR11 | The system SHALL notify doctors when patients miss more than two therapy sessions | Unit Testing | [TC_13](RehabEdge_AllTestCases_All.xlsx) |
+| FR13 | The system SHALL generate visual progress reports using aggregated session data | Unit Testing | [TC_21](RehabEdge_AllTestCases_All.xlsx) |
+| FR14 | The system SHALL generate weekly summaries including trends and completion data | Unit Testing | [TC_22](RehabEdge_AllTestCases_All.xlsx) |
+| FR15 | The system SHALL allow doctors to retrieve historical exercise data with filtering and authorization | Unit Testing | [TC_18](RehabEdge_AllTestCases_All.xlsx) |
+| FR20 | The system SHALL allow patients to schedule and manage virtual appointments | Unit Testing | [TC_20](RehabEdge_AllTestCases_All.xlsx) |
+
+---
+
+## 🚫 Completed (Untestable)
+
+| Requirement | Test Case Description | Reason |
+|-------------|----------------------|--------|
+| FR18 | The system SHALL support Android devices version 10 and above | This requirement is validated through device compatibility and instrumentation testing, not unit tests |
+| FR19 | The system SHALL support modern web browsers such as Chrome, Edge, and Firefox | This requirement is validated through browser compatibility and UI testing, not unit tests |
+
+---
+
+## ⏳ Completed (Untested)
+
+| Requirement | Test Case Description | Reason |
+|-------------|----------------------|--------|
+| FR4 | The system SHALL allow patients to delete their accounts securely | Test cases defined but not executed or automated |
+| FR17 | The system SHALL notify patients about upcoming virtual appointments | Notification flow exists but test execution not completed |
+| FR21 | The system SHALL allow patients to share progress reports with caregivers | Feature defined but no test coverage present |
+
+---
+
+## ❌ Uncompleted
+
+| Requirement | Test Case Description | Reason |
+|-------------|----------------------|--------|
+| FR8 | The system SHALL capture exercise sessions using camera and analyze posture using Edge AI | Complex feature involving camera, pose detection, and scoring is not fully implemented/tested |
