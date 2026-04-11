@@ -2,7 +2,7 @@
 
 ---
 
-## ✅ Completed (Completely tested and working)
+## Completed (Completely tested and working)
 
 | Requirement | Test Case Description | Test Type | Test Source |
 |-------------|----------------------|-----------|-------------|
@@ -17,7 +17,7 @@
 
 ---
 
-## 🔧 Completed (Has tests but needs more tests or fixes)
+## Completed (Has tests but needs more tests or fixes)
 
 | Requirement | Test Case Description | Test Type | Test Source |
 |-------------|----------------------|-----------|-------------|
@@ -31,7 +31,7 @@
 
 ---
 
-## 🚫 Completed (Untestable)
+## Completed (Untestable)
 
 | Requirement | Test Case Description | Reason |
 |-------------|----------------------|--------|
@@ -40,7 +40,7 @@
 
 ---
 
-## ⏳ Completed (Untested)
+## Completed (Untested)
 
 | Requirement | Test Case Description | Reason |
 |-------------|----------------------|--------|
@@ -50,7 +50,7 @@
 
 ---
 
-## ❌ Uncompleted
+## Uncompleted
 
 | Requirement | Test Case Description | Reason |
 |-------------|----------------------|--------|
