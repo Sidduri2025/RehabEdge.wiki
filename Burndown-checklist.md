@@ -8,7 +8,7 @@
 |-------------|----------------------|-----------|-------------|
 | FR1 | The system SHALL allow patients to create accounts with validation, duplicate checks, and password hashing | Unit Testing | [TC_01](https://github.com/Sidduri2025/RehabEdge/blob/main/Test%20Cases/TC_01.xlsx) |
 | FR2 | The system SHALL allow patients to update profile details with validation and authorization checks | Unit Testing | [TC_05](https://github.com/Sidduri2025/RehabEdge/blob/main/Test%20Cases/TC_05.xlsx) |
-| FR3 | The system SHALL allow patients to change passwords securely with validation and hashing | Unit Testing | [TC_06](R[ehabEdge_AllTestCases_All.xlsx](https://github.com/Sidduri2025/RehabEdge/blob/main/Test%20Cases/TC_06.xlsx)) |
+| FR3 | The system SHALL allow patients to change passwords securely with validation and hashing | Unit Testing | [TC_06](https://github.com/Sidduri2025/RehabEdge/blob/main/Test%20Cases/TC_06.xlsx)) |
 | FR5 | The system SHALL allow doctors to register with valid details and role assignment | UI Testing | [TC_15](https://github.com/Sidduri2025/RehabEdge/blob/main/Test%20Cases/TC_15.xlsx) |
 | FR6 | The system SHALL authenticate users using encrypted credentials and token generation | Unit Testing | [TC_02](https://github.com/Sidduri2025/RehabEdge/blob/main/Test%20Cases/TC_02.xlsx) |
 | FR9 | The system SHALL store exercise history correctly with patient linkage and validation | Unit Testing | [TC_09](https://github.com/Sidduri2025/RehabEdge/blob/main/Test%20Cases/TC_09.xlsx) |
